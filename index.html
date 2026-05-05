@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mothers of Destiny – Chama | Together We Rise · Kiambu, Kenya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Lato:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --maroon:#800000; --maroon-dark:#5a0000; --maroon-light:#a30000;
+  --purple:#6C5CE7; --purple-dark:#4a3cb5; --purple-light:#8b7ff0;
+  --gold:#D4AF37; --gold-light:#e8c84a; --gold-dark:#b8931f;
+  --green:#2ECC71; --green-dark:#219a52;
+  --white:#FFFFFF; --cream:#fdf8f0; --cream-dark:#f5ede0;
+  --text-dark:#1a0a0a; --text-mid:#3d1515; --text-light:#6b4545;
+  --shadow-soft:0 4px 24px rgba(128,0,0,.10);
+  --shadow-card:0 8px 40px rgba(108,92,231,.12);
+  --shadow-hover:0 16px 56px rgba(128,0,0,.18);
+  --radius-sm:12px; --radius-md:20px; --radius-lg:32px;
+  --transition:all .35s cubic-bezier(.4,0,.2,1);
+}
+body.dark-mode {
+  --white:#1a0a0a; --cream:#1f0f0f; --cream-dark:#2a1515;
+  --text-dark:#f5ede0; --text-mid:#e8c8a0; --text-light:#c8a880;
+  --shadow-soft:0 4px 24px rgba(0,0,0,.4); --shadow-card:0 8px 40px rgba(0,0,0,.3);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Lato',sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden;transition:background .4s,color .4s}
+img{max-width:100%;display:block;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;border:none;background:none;font-family:inherit}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--cream)}
+::-webkit-scrollbar-thumb{background:var(--maroon);border-radius:3px}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.2}
+h1{font-size:clamp(2.2rem,5vw,4rem)}
+h2{font-size:clamp(1.8rem,3.5vw,2.8rem)}
+h3{font-size:clamp(1.2rem,2vw,1.5rem)}
+p{line-height:1.8;color:var(--text-light)}
+
+/* ===== BUTTONS ===== */
+.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:50px;background:linear-gradient(135deg,var(--maroon),var(--purple));color:var(--white);font-weight:700;font-size:.95rem;letter-spacing:.5px;transition:var(--transition);box-shadow:0 4px 20px rgba(128,0,0,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(128,0,0,.45);background:linear-gradient(135deg,var(--maroon-light),var(--purple-light))}
+.btn-gold{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:50px;background:linear-gradient(135deg,var(--gold-dark),var(--gold-light));color:var(--text-dark);font-weight:700;font-size:.95rem;transition:var(--transition);box-shadow:0 4px 20px rgba(212,175,55,.3)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(212,175,55,.5)}
+.btn-outline{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:50px;border:2px solid var(--maroon);color:var(--maroon);font-weight:700;font-size:.9rem;transition:var(--transition)}
+.btn-outline:hover{background:var(--maroon);color:var(--white);transform:translateY(-2px)}
+.btn-whatsapp{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:50px;background:linear-gradient(135deg,#128C7E,#25D366);color:var(--white);font-weight:700;font-size:.95rem;transition:var(--transition);box-shadow:0 4px 20px rgba(37,211,102,.3)}
+.btn-whatsapp:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(37,211,102,.5)}
+
+/* ===== SECTION LABELS ===== */
+.section-label{display:inline-flex;align-items:center;gap:8px;font-family:'Lato',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold-dark);margin-bottom:16px}
+.section-label::before{content:'';display:block;width:28px;height:2px;background:var(--gold)}
+.section-title{color:var(--text-dark);margin-bottom:16px}
+.section-subtitle{font-size:1.1rem;max-width:580px}
+
+/* ===== NAVBAR ===== */
+#navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 5%;background:rgba(253,248,240,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(128,0,0,.08);transition:var(--transition);display:flex;align-items:center;justify-content:space-between;height:72px}
+body.dark-mode #navbar{background:rgba(26,10,10,.96)}
+#navbar.scrolled{box-shadow:var(--shadow-soft)}
+.nav-logo{display:flex;align-items:center;gap:12px}
+.nav-logo-icon{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--maroon),var(--purple));display:flex;align-items:center;justify-content:center;overflow:hidden}
+.nav-logo-img{width:42px;height:42px;object-fit:cover;border-radius:50%}
+.nav-logo-text{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:800;color:var(--maroon);line-height:1.1}
+.nav-logo-sub{font-size:.65rem;font-weight:300;color:var(--gold-dark);letter-spacing:1.5px;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links li a,.nav-links li button{padding:8px 14px;border-radius:var(--radius-sm);font-size:.88rem;font-weight:600;color:var(--text-mid);transition:var(--transition)}
+.nav-links li a:hover,.nav-links li button:hover{background:rgba(128,0,0,.07);color:var(--maroon)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+#darkToggle{width:40px;height:40px;border-radius:50%;background:var(--cream-dark);color:var(--text-mid);display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+#darkToggle:hover{background:var(--maroon);color:var(--white)}
+.hamburger{display:none;flex-direction:column;gap:5px;padding:8px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--maroon);border-radius:2px;transition:var(--transition)}
+.mobile-menu{display:none;position:fixed;top:72px;left:0;right:0;background:var(--white);z-index:999;padding:20px 5%;box-shadow:var(--shadow-soft);flex-direction:column;gap:4px}
+.mobile-menu.open{display:flex}
+.mobile-menu a,.mobile-menu button{padding:12px 16px;border-radius:var(--radius-sm);font-weight:600;color:var(--text-mid);text-align:left;width:100%;transition:var(--transition)}
+.mobile-menu a:hover,.mobile-menu button:hover{background:rgba(128,0,0,.07);color:var(--maroon)}
+
+/* ===== HERO ===== */
+#hero{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:120px 5% 80px}
+.hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(160deg,rgba(42,0,0,.88) 0%,rgba(61,0,80,.82) 50%,rgba(26,26,78,.80) 100%)}
+.hero-bg-pattern{position:absolute;inset:0;opacity:.04;background-image:radial-gradient(circle at 2px 2px,var(--gold) 1px,transparent 0);background-size:48px 48px;z-index:1}
+.hero-glow-1{position:absolute;top:-100px;right:-100px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(108,92,231,.35) 0%,transparent 70%);z-index:1}
+.hero-glow-2{position:absolute;bottom:-150px;left:10%;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(128,0,0,.4) 0%,transparent 70%);z-index:1}
+.hero-content{position:relative;z-index:2;max-width:700px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(212,175,55,.15);border:1px solid rgba(212,175,55,.35);padding:8px 20px;border-radius:50px;margin-bottom:28px;color:var(--gold-light);font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.hero-title{color:var(--white);margin-bottom:10px;font-style:italic;font-size:clamp(2.8rem,6vw,5rem)}
+.hero-title span{color:var(--gold);font-style:normal}
+.hero-tagline{font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,2.5vw,1.5rem);color:rgba(255,255,255,.65);margin-bottom:28px;font-style:italic}
+.hero-desc{color:rgba(255,255,255,.75);font-size:1.05rem;margin-bottom:40px;max-width:520px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px}
+.hero-stats{display:flex;gap:40px;flex-wrap:wrap;padding-top:40px;border-top:1px solid rgba(255,255,255,.12)}
+.hero-stat-num{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:800;color:var(--gold);line-height:1}
+.hero-stat-label{font-size:.82rem;color:rgba(255,255,255,.55);margin-top:4px;letter-spacing:1px;text-transform:uppercase}
+.hero-image-side{position:absolute;right:5%;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:16px;z-index:2}
+.hero-card-float{background:rgba(255,255,255,.07);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-md);padding:20px 24px;color:var(--white);min-width:210px;animation:floatCard 4s ease-in-out infinite}
+.hero-card-float:nth-child(2){animation-delay:2s;margin-left:24px}
+.hero-card-float:nth-child(3){animation-delay:1s}
+@keyframes floatCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hcf-icon{margin-bottom:10px}
+.hcf-val{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--gold)}
+.hcf-label{font-size:.78rem;color:rgba(255,255,255,.6)}
+.scroll-down{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;color:rgba(255,255,255,.45);font-size:.72rem;letter-spacing:2px;text-transform:uppercase;cursor:pointer;z-index:2;animation:bounceDown 2s ease-in-out infinite}
+@keyframes bounceDown{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+/* ===== CEREMONIES / LATEST NEWS BANNER ===== */
+#latest-news{padding:0;background:linear-gradient(90deg,var(--maroon-dark),var(--maroon),var(--purple-dark));overflow:hidden}
+.news-ticker-wrap{display:flex;align-items:center;gap:0;height:48px}
+.news-ticker-label{background:var(--gold);color:var(--text-dark);font-weight:800;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;padding:0 20px;height:100%;display:flex;align-items:center;white-space:nowrap;flex-shrink:0}
+.news-ticker-track{overflow:hidden;flex:1;height:100%;position:relative}
+.news-ticker-inner{display:flex;gap:60px;white-space:nowrap;animation:tickerScroll 30s linear infinite;align-items:center;height:100%;padding:0 20px}
+.news-ticker-inner:hover{animation-play-state:paused}
+@keyframes tickerScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ticker-item{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;color:rgba(255,255,255,.9);font-weight:600;flex-shrink:0}
+.ticker-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0}
+
+/* ===== ABOUT ===== */
+#about{padding:100px 5%;background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:56px}
+.about-image-wrap{position:relative}
+.about-img-main{width:100%;height:420px;border-radius:var(--radius-lg);overflow:hidden;position:relative}
+.about-img-main img{width:100%;height:100%;object-fit:cover}
+.about-img-main-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(128,0,0,.5) 0%,transparent 60%)}
+.about-img-overlay{position:absolute;bottom:-24px;right:-24px;background:var(--gold);border-radius:var(--radius-md);padding:24px 28px;text-align:center;box-shadow:var(--shadow-card)}
+.about-img-overlay strong{display:block;font-family:'Playfair Display',serif;font-size:2rem;color:var(--text-dark)}
+.about-img-overlay span{font-size:.78rem;color:var(--text-mid);letter-spacing:1px}
+.about-story-chip{display:inline-flex;align-items:center;gap:6px;background:rgba(128,0,0,.07);border-radius:50px;padding:6px 16px;font-size:.82rem;color:var(--maroon);margin-bottom:20px}
+.about-highlights{display:flex;flex-direction:column;gap:16px;margin:28px 0}
+.about-highlight{display:flex;align-items:flex-start;gap:14px;padding:16px 20px;border-radius:var(--radius-sm);background:var(--cream);transition:var(--transition)}
+.about-highlight:hover{box-shadow:var(--shadow-soft);transform:translateX(4px)}
+.ah-icon{flex-shrink:0;width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.ah-icon.maroon{background:rgba(128,0,0,.1)} .ah-icon.purple{background:rgba(108,92,231,.1)} .ah-icon.gold{background:rgba(212,175,55,.1)}
+.ah-title{font-weight:700;font-size:.92rem;color:var(--text-dark);margin-bottom:3px}
+.ah-text{font-size:.85rem}
+
+/* ===== GALLERY STRIP ===== */
+#gallery-strip{padding:72px 5%;background:var(--cream-dark)}
+.gallery-strip-title{text-align:center;margin-bottom:40px}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery-card{border-radius:var(--radius-md);overflow:hidden;position:relative;cursor:pointer;group:true}
+.gallery-card img{width:100%;height:220px;object-fit:cover;transition:transform .5s ease}
+.gallery-card:hover img{transform:scale(1.06)}
+.gallery-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(128,0,0,.7) 0%,transparent 60%);opacity:0;transition:var(--transition);display:flex;align-items:flex-end;padding:16px}
+.gallery-card:hover .gallery-card-overlay{opacity:1}
+.gallery-card-label{color:var(--white);font-size:.82rem;font-weight:700;letter-spacing:.5px}
+.gallery-tall{grid-row:span 2}
+.gallery-tall img{height:100%}
+
+/* ===== CEREMONIES SECTION ===== */
+#ceremonies{padding:100px 5%;background:var(--white)}
+.ceremonies-header{margin-bottom:56px}
+.ceremonies-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.ceremony-card{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card);transition:var(--transition);background:var(--white)}
+.ceremony-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover)}
+.ceremony-img{height:200px;overflow:hidden;position:relative}
+.ceremony-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ceremony-card:hover .ceremony-img img{transform:scale(1.06)}
+.ceremony-date-badge{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--text-dark);padding:5px 14px;border-radius:50px;font-size:.72rem;font-weight:800;letter-spacing:1px}
+.ceremony-new-badge{position:absolute;top:14px;right:14px;background:var(--green);color:var(--white);padding:5px 12px;border-radius:50px;font-size:.68rem;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.ceremony-body{padding:24px}
+.ceremony-title{font-size:1.05rem;font-weight:800;color:var(--text-dark);margin-bottom:8px}
+.ceremony-desc{font-size:.87rem;margin-bottom:16px}
+.ceremony-meta{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.ceremony-meta-item{display:flex;align-items:center;gap:5px;font-size:.78rem;color:var(--text-light);font-weight:600}
+
+/* ===== MISSION VISION ===== */
+#mission{padding:100px 5%;background:linear-gradient(160deg,#1a0000 0%,#2d0040 100%);position:relative;overflow:hidden}
+#mission::before{content:'';position:absolute;inset:0;opacity:.03;background-image:radial-gradient(circle at 2px 2px,white 1px,transparent 0);background-size:36px 36px}
+.mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:56px}
+.mv-card{background:rgba(255,255,255,.05);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-lg);padding:48px;transition:var(--transition)}
+.mv-card:hover{background:rgba(255,255,255,.08);transform:translateY(-4px)}
+.mv-icon-wrap{width:64px;height:64px;border-radius:20px;margin-bottom:28px;display:flex;align-items:center;justify-content:center}
+.mv-icon-wrap.maroon{background:rgba(128,0,0,.3);border:1px solid rgba(128,0,0,.5)}
+.mv-icon-wrap.purple{background:rgba(108,92,231,.2);border:1px solid rgba(108,92,231,.4)}
+.mv-card h3{color:var(--gold);font-size:1.6rem;margin-bottom:16px}
+.mv-card p{color:rgba(255,255,255,.7)}
+.mv-values{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.mv-value{display:flex;align-items:center;gap:10px;font-size:.9rem;color:rgba(255,255,255,.75)}
+.mv-value::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.mission-tagline{text-align:center;margin-top:64px;font-family:'Cormorant Garamond',serif;font-size:clamp(1.4rem,3vw,2rem);font-style:italic;color:rgba(255,255,255,.7);max-width:700px;margin-left:auto;margin-right:auto}
+.mission-tagline span{color:var(--gold)}
+
+/* ===== LEADERSHIP ===== */
+#leadership{padding:100px 5%;background:var(--cream)}
+.leadership-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:56px}
+.leader-card{background:var(--white);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card);transition:var(--transition)}
+.leader-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover)}
+.leader-img{height:260px;overflow:hidden;position:relative}
+.leader-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.leader-card:hover .leader-img img{transform:scale(1.05)}
+.leader-img-fallback{height:260px;display:flex;align-items:center;justify-content:center;position:relative}
+.leader-img-1{background:linear-gradient(135deg,#800000,#a0005a)}
+.leader-img-2{background:linear-gradient(135deg,#3d0050,#6C5CE7)}
+.leader-img-3{background:linear-gradient(135deg,#1a3a00,#2ECC71)}
+.leader-avatar{width:80px;height:80px;border-radius:50%;background:rgba(255,255,255,.2);backdrop-filter:blur(10px);border:3px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center}
+.leader-role-badge{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--text-dark);padding:5px 18px;border-radius:50px;font-size:.72rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;white-space:nowrap}
+.leader-body{padding:28px}
+.leader-name{font-size:1.25rem;font-weight:800;color:var(--text-dark);margin-bottom:6px}
+.leader-desc{font-size:.88rem;margin-bottom:20px}
+.leader-contact{display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--maroon);font-weight:600}
+
+/* ===== MEMBERS ===== */
+#members{padding:100px 5%;background:var(--white)}
+.members-top{display:grid;grid-template-columns:1fr 2fr;gap:48px;align-items:center;margin-top:56px}
+.members-highlight-card{background:linear-gradient(135deg,var(--maroon),var(--purple));border-radius:var(--radius-lg);padding:48px 40px;text-align:center;color:var(--white)}
+.mhc-num{font-family:'Playfair Display',serif;font-size:5rem;font-weight:800;color:var(--gold);line-height:1}
+.mhc-label{font-size:.88rem;opacity:.8;margin-top:8px;letter-spacing:1.5px;text-transform:uppercase}
+.mhc-divider{width:40px;height:2px;background:rgba(255,255,255,.2);margin:20px auto}
+.mhc-desc{font-size:.9rem;opacity:.75}
+.members-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
+.member-chip{background:var(--cream);border-radius:var(--radius-sm);padding:14px;text-align:center;transition:var(--transition);cursor:pointer}
+.member-chip:hover{background:rgba(128,0,0,.07);transform:scale(1.04)}
+.mc-avatar{width:44px;height:44px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--white)}
+.mc-name{font-size:.82rem;font-weight:700;color:var(--text-dark)}
+.mc-status{font-size:.7rem;color:var(--green-dark);margin-top:2px}
+
+/* ===== PROGRAMS ===== */
+#programs{padding:100px 5%;background:var(--cream)}
+.programs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.program-card{background:var(--white);border-radius:var(--radius-lg);padding:36px 32px;box-shadow:var(--shadow-soft);transition:var(--transition);position:relative;overflow:hidden}
+.program-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--maroon),var(--purple));transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+.program-card:hover::before{transform:scaleX(1)}
+.program-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.prog-icon{width:56px;height:56px;border-radius:16px;margin-bottom:24px;display:flex;align-items:center;justify-content:center}
+.prog-icon.m{background:rgba(128,0,0,.1)} .prog-icon.p{background:rgba(108,92,231,.1)} .prog-icon.g{background:rgba(212,175,55,.1)} .prog-icon.gr{background:rgba(46,204,113,.1)}
+.prog-title{font-size:1.1rem;font-weight:800;color:var(--text-dark);margin-bottom:10px}
+.prog-desc{font-size:.87rem}
+.prog-link{display:inline-flex;align-items:center;gap:6px;margin-top:20px;font-size:.83rem;font-weight:700;color:var(--maroon);transition:var(--transition)}
+.prog-link:hover{gap:10px}
+
+/* ===== MEETINGS ===== */
+#meetings{padding:100px 5%;background:linear-gradient(160deg,#0a0010 0%,#200030 100%);color:var(--white);position:relative;overflow:hidden}
+#meetings::before{content:'';position:absolute;inset:0;opacity:.03;background-image:radial-gradient(circle at 2px 2px,white 1px,transparent 0);background-size:40px 40px}
+.meetings-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;margin-top:56px;align-items:start}
+.meeting-main-card{background:rgba(255,255,255,.05);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-lg);padding:40px}
+.next-meeting-label{font-size:.75rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.next-meeting-label::before{content:'';display:block;width:16px;height:1px;background:var(--gold)}
+#nextMeetingDate{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--white);margin-bottom:24px}
+.countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:32px}
+.countdown-block{background:rgba(255,255,255,.06);border-radius:var(--radius-sm);padding:16px 8px;text-align:center}
+.countdown-num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:800;color:var(--gold);line-height:1}
+.countdown-unit{font-size:.68rem;color:rgba(255,255,255,.5);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px}
+.meeting-info-list{display:flex;flex-direction:column;gap:14px}
+.mi-item{display:flex;align-items:center;gap:12px;font-size:.9rem;color:rgba(255,255,255,.8)}
+.contrib-cards{display:flex;flex-direction:column;gap:16px}
+.contrib-card{background:rgba(255,255,255,.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-md);padding:28px 32px;transition:var(--transition)}
+.contrib-card:hover{background:rgba(255,255,255,.09)}
+.cc-label{font-size:.72rem;color:rgba(255,255,255,.5);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.cc-value{font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--gold);font-weight:700}
+.cc-desc{font-size:.85rem;color:rgba(255,255,255,.65);margin-top:6px}
+.progress-bar-wrap{margin-top:16px}
+.progress-bar-track{height:6px;background:rgba(255,255,255,.1);border-radius:3px;overflow:hidden}
+.progress-bar-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--gold),var(--gold-light))}
+
+/* ===== TESTIMONIALS ===== */
+#testimonials{padding:100px 5%;background:var(--white)}
+.testi-slider{position:relative;margin-top:56px;overflow:hidden}
+.testi-track{display:flex;transition:transform .5s cubic-bezier(.4,0,.2,1)}
+.testi-card{min-width:100%;padding:0 4px}
+.testi-inner{background:var(--cream);border-radius:var(--radius-lg);padding:48px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start;max-width:800px;margin:0 auto;box-shadow:var(--shadow-soft)}
+.testi-quote-icon{color:var(--maroon);opacity:.2;flex-shrink:0}
+.testi-text{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-style:italic;color:var(--text-dark);line-height:1.7;margin-bottom:24px}
+.testi-author{display:flex;align-items:center;gap:14px}
+.testi-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--maroon),var(--purple));display:flex;align-items:center;justify-content:center;color:var(--white);font-family:'Playfair Display',serif;font-weight:700;font-size:1.1rem;flex-shrink:0;overflow:hidden}
+.testi-avatar img{width:100%;height:100%;object-fit:cover}
+.testi-name{font-weight:700;font-size:.9rem;color:var(--text-dark)}
+.testi-role{font-size:.78rem;color:var(--gold-dark)}
+.testi-nav{display:flex;justify-content:center;gap:10px;margin-top:32px}
+.testi-dot{width:10px;height:10px;border-radius:50%;background:rgba(128,0,0,.2);cursor:pointer;transition:var(--transition);border:none}
+.testi-dot.active{background:var(--maroon);transform:scale(1.3)}
+.testi-arrows{display:flex;justify-content:center;gap:12px;margin-top:20px}
+.testi-arrow{width:44px;height:44px;border-radius:50%;border:2px solid rgba(128,0,0,.2);display:flex;align-items:center;justify-content:center;color:var(--maroon);transition:var(--transition)}
+.testi-arrow:hover{background:var(--maroon);color:var(--white);border-color:var(--maroon)}
+
+/* ===== TIMELINE ===== */
+#timeline-section{padding:100px 5%;background:var(--cream)}
+.timeline{position:relative;max-width:700px;margin:56px auto 0}
+.timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--maroon),var(--purple));transform:translateX(-50%)}
+.tl-item{display:flex;align-items:flex-start;gap:24px;margin-bottom:40px;position:relative}
+.tl-item.right{flex-direction:row-reverse}
+.tl-dot{flex-shrink:0;width:16px;height:16px;border-radius:50%;background:var(--gold);border:3px solid var(--white);box-shadow:0 0 0 3px var(--gold);margin-top:6px;position:absolute;left:50%;transform:translateX(-50%)}
+.tl-content{background:var(--white);border-radius:var(--radius-md);padding:20px 24px;box-shadow:var(--shadow-soft);width:43%;transition:var(--transition)}
+.tl-item.right .tl-content{margin-left:auto}
+.tl-content:hover{box-shadow:var(--shadow-hover);transform:scale(1.02)}
+.tl-year{font-size:.75rem;color:var(--gold-dark);font-weight:800;letter-spacing:1.5px;margin-bottom:6px}
+.tl-title{font-size:.95rem;font-weight:700;color:var(--text-dark);margin-bottom:4px}
+.tl-desc{font-size:.82rem}
+
+/* ===== COUNTERS ===== */
+#counters{padding:80px 5%;background:linear-gradient(135deg,var(--maroon) 0%,#3d0050 50%,var(--purple-dark) 100%)}
+.counters-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.counter-item{text-align:center}
+.counter-num{font-family:'Playfair Display',serif;font-size:3.2rem;font-weight:800;color:var(--gold);line-height:1}
+.counter-label{font-size:.82rem;color:rgba(255,255,255,.7);margin-top:8px;letter-spacing:1.5px;text-transform:uppercase}
+
+/* ===== NEWSLETTER ===== */
+#newsletter{padding:72px 5%;background:var(--cream-dark)}
+.newsletter-inner{background:linear-gradient(135deg,var(--maroon),var(--purple));border-radius:var(--radius-lg);padding:56px;text-align:center;max-width:700px;margin:0 auto;color:var(--white)}
+.newsletter-inner h2{color:var(--white);margin-bottom:12px}
+.newsletter-inner p{color:rgba(255,255,255,.75);margin-bottom:32px}
+.newsletter-form{display:flex;gap:12px;max-width:460px;margin:0 auto}
+.newsletter-form input{flex:1;padding:14px 18px;border-radius:50px;border:none;font-family:inherit;font-size:.9rem}
+.newsletter-form input:focus{outline:2px solid var(--gold)}
+
+/* ===== CONTACT ===== */
+#contact{padding:100px 5%;background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:56px;align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:28px}
+.ci-item{display:flex;gap:16px;align-items:flex-start}
+.ci-icon-wrap{width:48px;height:48px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.ci-icon-wrap.m{background:rgba(128,0,0,.1)} .ci-icon-wrap.p{background:rgba(108,92,231,.1)} .ci-icon-wrap.g{background:rgba(212,175,55,.1)}
+.ci-label{font-size:.75rem;color:var(--gold-dark);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.ci-value{font-size:.95rem;font-weight:600;color:var(--text-dark)}
+.wa-cta{background:linear-gradient(135deg,#0d5c51,#128C7E);border-radius:var(--radius-lg);padding:40px;color:var(--white);margin-top:8px}
+.wa-cta h3{color:var(--white);margin-bottom:10px}
+.wa-cta p{color:rgba(255,255,255,.75);margin-bottom:24px;font-size:.9rem}
+.quick-form{background:var(--cream);border-radius:var(--radius-lg);padding:40px}
+.quick-form h3{margin-bottom:24px}
+.form-group{margin-bottom:20px}
+.form-label{display:block;font-size:.82rem;font-weight:700;color:var(--text-dark);margin-bottom:8px;letter-spacing:.5px}
+.form-input,.form-textarea,.form-select{width:100%;padding:13px 16px;border-radius:var(--radius-sm);border:2px solid rgba(128,0,0,.12);background:var(--white);font-family:inherit;font-size:.9rem;color:var(--text-dark);transition:var(--transition)}
+.form-input:focus,.form-textarea:focus,.form-select:focus{outline:none;border-color:var(--maroon);box-shadow:0 0 0 4px rgba(128,0,0,.08)}
+.form-textarea{resize:vertical;min-height:100px}
+
+/* ===== FOOTER ===== */
+footer{background:#0d0005;color:rgba(255,255,255,.7);padding:72px 5% 32px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:48px;margin-bottom:56px}
+.footer-brand h3{color:var(--white);margin-bottom:12px}
+.footer-brand p{font-size:.87rem;max-width:250px;line-height:1.7}
+.footer-col h4{color:var(--gold);font-size:.8rem;letter-spacing:2px;text-transform:uppercase;font-family:'Lato',sans-serif;font-weight:700;margin-bottom:20px}
+.footer-links{display:flex;flex-direction:column;gap:10px}
+.footer-links a,.footer-links button{font-size:.87rem;color:rgba(255,255,255,.6);transition:var(--transition);text-align:left}
+.footer-links a:hover,.footer-links button:hover{color:var(--gold);padding-left:4px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.footer-copy{font-size:.82rem}
+.footer-legal{display:flex;gap:20px}
+.footer-legal button{font-size:.82rem;color:rgba(255,255,255,.5);transition:var(--transition)}
+.footer-legal button:hover{color:var(--gold)}
+
+/* ===== FLOATING WHATSAPP ===== */
+#floatWhatsapp{position:fixed;bottom:28px;right:28px;z-index:999;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#128C7E,#25D366);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 24px rgba(37,211,102,.45);cursor:pointer;transition:var(--transition);animation:pulseWA 3s ease-in-out infinite}
+#floatWhatsapp:hover{transform:scale(1.12);box-shadow:0 8px 36px rgba(37,211,102,.6)}
+@keyframes pulseWA{0%,100%{box-shadow:0 4px 24px rgba(37,211,102,.45)}50%{box-shadow:0 4px 40px rgba(37,211,102,.7),0 0 0 12px rgba(37,211,102,.1)}}
+
+/* ===== MODALS ===== */
+.modal-overlay{display:none;position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.75);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .3s ease}
+.modal-overlay.active{display:flex;opacity:1}
+.modal-box{background:var(--white);border-radius:var(--radius-lg);width:100%;max-width:740px;max-height:90vh;overflow-y:auto;position:relative;box-shadow:0 24px 80px rgba(0,0,0,.4);transform:translateY(20px);transition:transform .35s cubic-bezier(.4,0,.2,1)}
+.modal-overlay.active .modal-box{transform:translateY(0)}
+.modal-header{position:sticky;top:0;z-index:10;background:var(--white);padding:28px 36px 20px;border-bottom:1px solid rgba(128,0,0,.08);display:flex;align-items:flex-start;justify-content:space-between}
+.modal-title{font-size:1.4rem;color:var(--text-dark)}
+.modal-subtitle{font-size:.85rem;color:var(--text-light);margin-top:4px}
+.modal-close{width:36px;height:36px;border-radius:50%;background:rgba(128,0,0,.07);color:var(--maroon);display:flex;align-items:center;justify-content:center;transition:var(--transition);flex-shrink:0}
+.modal-close:hover{background:var(--maroon);color:var(--white);transform:rotate(90deg)}
+.modal-body{padding:36px}
+.modal-section{margin-bottom:32px}
+.modal-section h3{color:var(--maroon);margin-bottom:12px;font-size:1.1rem}
+.modal-section p{font-size:.93rem;line-height:1.8;margin-bottom:10px}
+.modal-section ul{padding-left:20px}
+.modal-section ul li{font-size:.92rem;line-height:1.8;color:var(--text-light)}
+.modal-tag{display:inline-block;background:rgba(128,0,0,.08);color:var(--maroon);padding:4px 12px;border-radius:50px;font-size:.75rem;font-weight:700;margin:3px;letter-spacing:.5px}
+.modal-divider{height:1px;background:rgba(128,0,0,.08);margin:24px 0}
+.modal-banner{height:120px;border-radius:var(--radius-md);margin-bottom:28px;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:2rem;font-style:italic;color:rgba(255,255,255,.7)}
+.modal-banner.mb1{background:linear-gradient(135deg,var(--maroon),var(--purple-dark))}
+.modal-banner.mb2{background:linear-gradient(135deg,#1a0030,var(--purple))}
+.modal-banner.mb3{background:linear-gradient(135deg,var(--gold-dark),var(--gold));color:rgba(0,0,0,.4)}
+.modal-banner.mb4{background:linear-gradient(135deg,#0a2a0a,var(--green-dark))}
+.modal-banner img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius-md)}
+.modal-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.modal-gallery-item{height:120px;border-radius:var(--radius-sm);overflow:hidden}
+.modal-gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.modal-gallery-item:hover img{transform:scale(1.08)}
+.modal-form .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.faq-item{border-bottom:1px solid rgba(128,0,0,.08);padding:16px 0}
+.faq-q{font-weight:700;font-size:.95rem;color:var(--text-dark);margin-bottom:8px;display:flex;align-items:flex-start;gap:8px}
+.faq-q::before{content:'Q';flex-shrink:0;background:var(--maroon);color:var(--white);width:22px;height:22px;border-radius:50%;font-size:.7rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.faq-a{font-size:.87rem;color:var(--text-light);line-height:1.7;padding-left:30px}
+.donation-method{background:var(--cream);border-radius:var(--radius-md);padding:20px 24px;margin-bottom:14px;display:flex;align-items:center;gap:16px}
+.dm-icon{width:44px;height:44px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.dm-label{font-weight:700;font-size:.9rem;color:var(--text-dark)}
+.dm-detail{font-size:.83rem;color:var(--text-light)}
+.leader-modal-profile{display:flex;gap:28px;align-items:flex-start;margin-bottom:28px}
+.lmp-avatar{width:88px;height:88px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--white);overflow:hidden}
+.lmp-avatar img{width:100%;height:100%;object-fit:cover}
+.lmp-name{font-size:1.3rem;font-weight:800;color:var(--text-dark);margin-bottom:4px}
+.lmp-role{display:inline-block;background:var(--gold);color:var(--text-dark);padding:3px 14px;border-radius:50px;font-size:.72rem;font-weight:800;letter-spacing:1px;margin-bottom:12px}
+.lmp-bio{font-size:.9rem;line-height:1.7}
+.blog-post{padding:20px 0;border-bottom:1px solid rgba(128,0,0,.08)}
+.bp-date{font-size:.75rem;color:var(--gold-dark);font-weight:700;letter-spacing:1px;margin-bottom:6px}
+.bp-title{font-size:1rem;font-weight:700;color:var(--text-dark);margin-bottom:6px}
+.bp-excerpt{font-size:.85rem}
+.event-item{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid rgba(128,0,0,.08);align-items:flex-start}
+.ei-date{background:linear-gradient(135deg,var(--maroon),var(--purple));color:var(--white);border-radius:var(--radius-sm);padding:10px 14px;text-align:center;flex-shrink:0;min-width:60px}
+.ei-day{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:800;line-height:1}
+.ei-month{font-size:.65rem;letter-spacing:1px;text-transform:uppercase;opacity:.8}
+.ei-title{font-weight:700;font-size:.95rem;color:var(--text-dark);margin-bottom:4px}
+.ei-desc{font-size:.83rem}
+.members-table{width:100%;border-collapse:collapse}
+.members-table th{background:rgba(128,0,0,.07);padding:12px 16px;text-align:left;font-size:.8rem;font-weight:700;color:var(--maroon);letter-spacing:.5px}
+.members-table td{padding:12px 16px;font-size:.87rem;border-bottom:1px solid rgba(128,0,0,.06);color:var(--text-light)}
+.members-table tr:hover td{background:rgba(128,0,0,.03)}
+.status-active{color:var(--green-dark);font-weight:700;font-size:.78rem}
+
+/* ===== REVEAL ANIMATIONS ===== */
+.reveal{opacity:0;transform:translateX(-30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateX(0)}
+.reveal-up{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal-up.visible{opacity:1;transform:translateY(0)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .hero-image-side{display:none}
+  .leadership-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .counters-grid{grid-template-columns:repeat(2,1fr);gap:24px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .ceremonies-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .about-grid,.mv-grid,.meetings-grid,.contact-grid{grid-template-columns:1fr}
+  .members-top{grid-template-columns:1fr}
+  .programs-grid{grid-template-columns:1fr}
+  .leadership-grid,.ceremonies-grid{grid-template-columns:1fr}
+  .timeline::before{left:16px}
+  .tl-item,.tl-item.right{flex-direction:column;padding-left:40px}
+  .tl-dot{left:16px;transform:none}
+  .tl-content,.tl-item.right .tl-content{width:100%;margin:0}
+  .footer-grid{grid-template-columns:1fr}
+  .modal-form .form-row{grid-template-columns:1fr}
+  .newsletter-form{flex-direction:column}
+  .testi-inner{grid-template-columns:1fr}
+  .leader-modal-profile{flex-direction:column}
+  .modal-gallery{grid-template-columns:repeat(2,1fr)}
+  .countdown-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+  .hero-actions{flex-direction:column}
+  .hero-stats{gap:24px}
+  .modal-box{border-radius:var(--radius-md)}
+  .modal-header,.modal-body{padding:20px}
+  .counters-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <div class="nav-logo-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+    </div>
+    <div>
+      <div class="nav-logo-text">Mothers of Destiny</div>
+      <div class="nav-logo-sub">Chama · Kiambu · Est. 2013</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#ceremonies">Ceremonies</a></li>
+    <li><a href="#mission">Mission</a></li>
+    <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#meetings">Meetings</a></li>
+    <li><button onclick="openModal('modal-members')">Members</button></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button id="darkToggle" aria-label="Toggle dark mode" onclick="toggleDark()">
+      <svg id="darkIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <a href="https://wa.me/254712883849" target="_blank" class="btn-whatsapp" style="padding:10px 20px;font-size:.82rem">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#ceremonies" onclick="closeMenu()">Ceremonies</a>
+  <a href="#mission" onclick="closeMenu()">Mission &amp; Vision</a>
+  <a href="#leadership" onclick="closeMenu()">Leadership</a>
+  <button onclick="openModal('modal-members');closeMenu()">Members</button>
+  <a href="#programs" onclick="closeMenu()">Programs</a>
+  <a href="#meetings" onclick="closeMenu()">Meetings</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="https://wa.me/254712883849" target="_blank">Join WhatsApp</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <img class="hero-bg-img" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1600&auto=format&fit=crop&q=80" alt="Community of mothers together" loading="eager">
+  <div class="hero-overlay"></div>
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      Est. 2013 · Kiambu, Kenya
+    </div>
+    <h1 class="hero-title">Mothers of<br><span>Destiny</span></h1>
+    <p class="hero-tagline">"Together we carry each other's burdens with love."</p>
+    <p class="hero-desc">A community of 13 strong mothers based in Kiambu County who support each other and their children with disabilities — financially, emotionally, and spiritually since 2013.</p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="openModal('modal-about')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        Our Story
+      </button>
+      <a href="https://wa.me/254712883849" target="_blank" class="btn-whatsapp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        Join WhatsApp
+      </a>
+      <button class="btn-outline" style="border-color:rgba(255,255,255,.5);color:var(--white)" onclick="openModal('modal-membership')">Become a Member</button>
+    </div>
+    <div class="hero-stats">
+      <div><div class="hero-stat-num">13</div><div class="hero-stat-label">Active Members</div></div>
+      <div><div class="hero-stat-num" id="yearsActive">13</div><div class="hero-stat-label">Years Active</div></div>
+      <div><div class="hero-stat-num">KES 1,500</div><div class="hero-stat-label">Monthly Contribution</div></div>
+    </div>
+  </div>
+  <div class="hero-image-side">
+    <div class="hero-card-float">
+      <div class="hcf-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <div class="hcf-val">13</div><div class="hcf-label">Sister Members</div>
+    </div>
+    <div class="hero-card-float">
+      <div class="hcf-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <div class="hcf-val">Kiambu</div><div class="hcf-label">County, Kenya</div>
+    </div>
+    <div class="hero-card-float">
+      <div class="hcf-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+      <div class="hcf-val">3rd Sat</div><div class="hcf-label">Monthly Meeting</div>
+    </div>
+  </div>
+  <div class="scroll-down" onclick="document.getElementById('latest-news').scrollIntoView({behavior:'smooth'})">
+    <span>Scroll</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+  </div>
+</section>
+
+<!-- ===== NEWS TICKER ===== -->
+<div id="latest-news">
+  <div class="news-ticker-wrap">
+    <div class="news-ticker-label">Latest News</div>
+    <div class="news-ticker-track">
+      <div class="news-ticker-inner" id="tickerInner">
+        <span class="ticker-item"><span class="ticker-dot"></span>May 2026 — Annual General Meeting held in Kiambu Town with all 13 members present</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>April 2026 — Easter Celebration &amp; Prayer Ceremony at Grace's home in Kiambu</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>March 2026 — Successful 13th Anniversary Gala — 13 years of love and sisterhood!</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>February 2026 — Valentine's Solidarity Drive raised KES 8,000 for members' children</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>January 2026 — New Year Vision Setting Ceremony: Kiambu chama launches 2026 goals</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>December 2025 — Year-End Gala &amp; Awards Ceremony in Kiambu, celebrating 12 years</span>
+        <!-- duplicate for seamless loop -->
+        <span class="ticker-item"><span class="ticker-dot"></span>May 2026 — Annual General Meeting held in Kiambu Town with all 13 members present</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>April 2026 — Easter Celebration &amp; Prayer Ceremony at Grace's home in Kiambu</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>March 2026 — Successful 13th Anniversary Gala — 13 years of love and sisterhood!</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>February 2026 — Valentine's Solidarity Drive raised KES 8,000 for members' children</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>January 2026 — New Year Vision Setting Ceremony: Kiambu chama launches 2026 goals</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>December 2025 — Year-End Gala &amp; Awards Ceremony in Kiambu, celebrating 12 years</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="reveal">
+    <div class="section-label">Who We Are</div>
+    <h2 class="section-title">A Bond Forged in Love &amp; Resilience</h2>
+    <p class="section-subtitle">Since 2013, we have stood shoulder to shoulder — 13 mothers in Kiambu County, Kenya, bound by shared experience, mutual love, and an unwavering commitment to our children.</p>
+  </div>
+  <div class="about-grid">
+    <div class="about-image-wrap reveal">
+      <div class="about-img-main">
+        <img src="https://images.unsplash.com/photo-1607748862156-7c548e7e98f4?w=800&auto=format&fit=crop&q=80" alt="Mothers supporting each other in community">
+        <div class="about-img-main-overlay"></div>
+      </div>
+      <div class="about-img-overlay">
+        <strong>2013</strong>
+        <span>Founded With Love · Kiambu</span>
+      </div>
+    </div>
+    <div class="reveal" style="transition-delay:.15s">
+      <div class="about-story-chip">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#800000" stroke-width="2.5" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        Our Founding Story
+      </div>
+      <h2 style="margin-bottom:16px">More Than a Chama —<br>A Family</h2>
+      <p>Mothers of Destiny was born in Kiambu County from a simple truth: that when mothers of children with disabilities come together, they find strength they never knew they had. Founded in 2013 by a group of women who refused to walk this journey alone, we have grown into a community of 13 resilient, loving sisters.</p>
+      <div class="about-highlights">
+        <div class="about-highlight">
+          <div class="ah-icon maroon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#800000" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><div class="ah-title">13 Sister Members — Kiambu County</div><p class="ah-text">Every member brings unique strength, love and grace to our Kiambu circle.</p></div>
+        </div>
+        <div class="about-highlight">
+          <div class="ah-icon purple"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div><div class="ah-title">Emotional &amp; Financial Support</div><p class="ah-text">We support each other through contributions, counseling, and shared resources.</p></div>
+        </div>
+        <div class="about-highlight">
+          <div class="ah-icon gold"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+          <div><div class="ah-title">Monthly Gatherings in Kiambu</div><p class="ah-text">Every 3rd Saturday, we meet at members' homes across Kiambu County — a sacred space to share and heal.</p></div>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn-primary" onclick="openModal('modal-about')">Full Story</button>
+        <button class="btn-outline" onclick="openModal('modal-story')">Since 2013</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PHOTO GALLERY STRIP ===== -->
+<section id="gallery-strip">
+  <div class="gallery-strip-title reveal-up">
+    <div class="section-label" style="justify-content:center">Our Community</div>
+    <h2 class="section-title">Life in Our Circle</h2>
+    <p style="max-width:500px;margin:0 auto;text-align:center">Moments of joy, fellowship, and love from our gatherings across Kiambu County.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-card gallery-tall reveal">
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&auto=format&fit=crop&q=80" alt="Women in community gathering Kiambu">
+      <div class="gallery-card-overlay"><span class="gallery-card-label">Community Gathering</span></div>
+    </div>
+    <div class="gallery-card reveal" style="transition-delay:.1s">
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&auto=format&fit=crop&q=80" alt="Mothers supporting each other">
+      <div class="gallery-card-overlay"><span class="gallery-card-label">Sister Support</span></div>
+    </div>
+    <div class="gallery-card reveal" style="transition-delay:.15s">
+      <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=600&auto=format&fit=crop&q=80" alt="Children with disabilities being celebrated">
+      <div class="gallery-card-overlay"><span class="gallery-card-label">Children's Celebration</span></div>
+    </div>
+    <div class="gallery-card reveal" style="transition-delay:.2s">
+      <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=600&auto=format&fit=crop&q=80" alt="Community prayer circle">
+      <div class="gallery-card-overlay"><span class="gallery-card-label">Prayer Circle</span></div>
+    </div>
+    <div class="gallery-card reveal" style="transition-delay:.25s">
+      <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=600&auto=format&fit=crop&q=80" alt="Fundraising and contributions">
+      <div class="gallery-card-overlay"><span class="gallery-card-label">Contribution Day</span></div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:32px">
+    <button class="btn-outline" onclick="openModal('modal-gallery')">View Full Gallery</button>
+  </div>
+</section>
+
+<!-- ===== LATEST CEREMONIES ===== -->
+<section id="ceremonies">
+  <div class="ceremonies-header reveal">
+    <div class="section-label">2026 Updates</div>
+    <h2 class="section-title">Latest Ceremonies &amp; Events</h2>
+    <p class="section-subtitle">Celebrating milestones, seasons, and sisterhood across Kiambu County in 2026.</p>
+  </div>
+  <div class="ceremonies-grid">
+
+    <div class="ceremony-card reveal">
+      <div class="ceremony-img">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&auto=format&fit=crop&q=80" alt="13th Anniversary Gala ceremony">
+        <div class="ceremony-date-badge">March 2026</div>
+        <div class="ceremony-new-badge">Latest</div>
+      </div>
+      <div class="ceremony-body">
+        <div class="ceremony-title">13th Anniversary Gala</div>
+        <p class="ceremony-desc">A grand celebration of 13 years of sisterhood, resilience, and love. All 13 members attended the evening dinner and awards at a Kiambu venue. Long-serving members were honored with certificates.</p>
+        <div class="ceremony-meta">
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 15 March 2026</div>
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kiambu Town</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ceremony-card reveal" style="transition-delay:.1s">
+      <div class="ceremony-img">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&auto=format&fit=crop&q=80" alt="Easter Prayer Ceremony">
+        <div class="ceremony-date-badge">April 2026</div>
+        <div class="ceremony-new-badge">Recent</div>
+      </div>
+      <div class="ceremony-body">
+        <div class="ceremony-title">Easter Prayer &amp; Fellowship Ceremony</div>
+        <p class="ceremony-desc">Our annual Easter gathering united members in prayer, praise and food at Grace's home in Kiambu. A special collection was taken for two members' children requiring medical support.</p>
+        <div class="ceremony-meta">
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 19 April 2026</div>
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kiambu — Grace's Home</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ceremony-card reveal" style="transition-delay:.2s">
+      <div class="ceremony-img">
+        <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&auto=format&fit=crop&q=80" alt="Annual General Meeting 2026">
+        <div class="ceremony-date-badge">May 2026</div>
+        <div class="ceremony-new-badge">Just Held</div>
+      </div>
+      <div class="ceremony-body">
+        <div class="ceremony-title">2026 Annual General Meeting</div>
+        <p class="ceremony-desc">The 2026 AGM brought all members together to review finances, elect officials, and set the vision for the year. KES 19,500 monthly pool confirmed. New savings target set for the year.</p>
+        <div class="ceremony-meta">
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 17 May 2026</div>
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kiambu Town Hall</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ceremony-card reveal" style="transition-delay:.05s">
+      <div class="ceremony-img">
+        <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=600&auto=format&fit=crop&q=80" alt="Valentine Solidarity Drive">
+        <div class="ceremony-date-badge">February 2026</div>
+      </div>
+      <div class="ceremony-body">
+        <div class="ceremony-title">Valentine's Solidarity Drive</div>
+        <p class="ceremony-desc">Members organized a special love-themed fundraiser to support two children requiring therapy equipment. KES 8,000 was raised in a single afternoon of giving and celebration.</p>
+        <div class="ceremony-meta">
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 14 Feb 2026</div>
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kiambu</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ceremony-card reveal" style="transition-delay:.15s">
+      <div class="ceremony-img">
+        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&auto=format&fit=crop&q=80" alt="New Year Vision Setting 2026">
+        <div class="ceremony-date-badge">January 2026</div>
+      </div>
+      <div class="ceremony-body">
+        <div class="ceremony-title">New Year Vision Setting Ceremony</div>
+        <p class="ceremony-desc">The chama opened 2026 with intention — members shared personal and group goals, renewed commitment vows, and prayed over the year ahead. Held with joy at Mary's home in Kiambu.</p>
+        <div class="ceremony-meta">
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 18 Jan 2026</div>
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kiambu — Mary's Home</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ceremony-card reveal" style="transition-delay:.25s">
+      <div class="ceremony-img">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&auto=format&fit=crop&q=80" alt="2025 Year-End Gala Kiambu">
+        <div class="ceremony-date-badge">December 2025</div>
+      </div>
+      <div class="ceremony-body">
+        <div class="ceremony-title">Year-End Gala &amp; Awards Ceremony</div>
+        <p class="ceremony-desc">A beautiful evening dinner in Kiambu celebrating 12 years. Members were feted with awards for Most Consistent Contributor, Most Encouraging Sister, and Best Meeting Host of 2025.</p>
+        <div class="ceremony-meta">
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 20 Dec 2025</div>
+          <div class="ceremony-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kiambu Town</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div style="text-align:center;margin-top:40px">
+    <button class="btn-primary" onclick="openModal('modal-events')">View All Events &amp; Upcoming</button>
+  </div>
+</section>
+
+<!-- ===== COUNTERS ===== -->
+<section id="counters">
+  <div class="counters-grid">
+    <div class="counter-item reveal-up"><div class="counter-num" data-target="13">0</div><div class="counter-label">Active Members</div></div>
+    <div class="counter-item reveal-up" style="transition-delay:.1s"><div class="counter-num" id="yearsCounter" data-target="13">0</div><div class="counter-label">Years of Unity</div></div>
+    <div class="counter-item reveal-up" style="transition-delay:.2s"><div class="counter-num" data-target="1500">0</div><div class="counter-label">KES Monthly Contribution</div></div>
+    <div class="counter-item reveal-up" style="transition-delay:.3s"><div class="counter-num" data-target="156">0</div><div class="counter-label">Meetings Held</div></div>
+  </div>
+</section>
+
+<!-- ===== MISSION & VISION ===== -->
+<section id="mission">
+  <div class="reveal" style="text-align:center">
+    <div class="section-label" style="justify-content:center">Our Purpose</div>
+    <h2 class="section-title" style="color:var(--gold)">Mission &amp; Vision</h2>
+    <p class="section-subtitle" style="color:rgba(255,255,255,.65);margin:0 auto">Guided by love, driven by purpose — every action we take is rooted in a shared commitment to uplift our children and each other in Kiambu and beyond.</p>
+  </div>
+  <div class="mv-grid">
+    <div class="mv-card reveal">
+      <div class="mv-icon-wrap maroon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <h3>Our Mission</h3>
+      <p>To empower mothers of children with disabilities in Kiambu County through financial solidarity, emotional support, shared resources, and advocacy — so that no mother walks this journey alone.</p>
+      <div class="mv-values">
+        <div class="mv-value">Financial empowerment through monthly contributions</div>
+        <div class="mv-value">Emotional support and peer counseling</div>
+        <div class="mv-value">Access to resources for disabled children</div>
+        <div class="mv-value">Community advocacy and awareness in Kiambu</div>
+      </div>
+      <button class="btn-gold" style="margin-top:28px" onclick="openModal('modal-mission')">Learn More</button>
+    </div>
+    <div class="mv-card reveal" style="transition-delay:.2s">
+      <div class="mv-icon-wrap purple"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+      <h3>Our Vision</h3>
+      <p>A Kenya — starting with Kiambu County — where every mother of a child with a disability is empowered, supported, and celebrated; and where every child has access to the care and opportunities they deserve.</p>
+      <div class="mv-values">
+        <div class="mv-value">A Kiambu society of inclusion and dignity</div>
+        <div class="mv-value">Mothers who lead and inspire communities</div>
+        <div class="mv-value">Children with disabilities living full lives</div>
+        <div class="mv-value">A chama that grows to serve more families by 2030</div>
+      </div>
+      <button class="btn-gold" style="margin-top:28px" onclick="openModal('modal-vision')">Learn More</button>
+    </div>
+  </div>
+  <p class="mission-tagline">"Every contribution, every meeting, every tear shed together in Kiambu — is a <span>seed planted</span> for our children's tomorrow."</p>
+</section>
+
+<!-- ===== LEADERSHIP ===== -->
+<section id="leadership">
+  <div class="reveal">
+    <div class="section-label">Who Leads Us</div>
+    <h2 class="section-title">Our Leadership</h2>
+    <p class="section-subtitle">Dedicated women who serve with humility, wisdom, and a heart full of love for our Kiambu community.</p>
+  </div>
+  <div class="leadership-grid">
+    <div class="leader-card reveal">
+      <div class="leader-img">
+        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=500&auto=format&fit=crop&q=80&face=1" alt="Chair Lady Grace Wanjiku">
+        <div class="leader-role-badge">Chair Lady</div>
+      </div>
+      <div class="leader-body">
+        <div class="leader-name">Grace Wanjiku Mwangi</div>
+        <p class="leader-desc">A pillar of strength who has led our chama with grace since its founding in Kiambu. She brings wisdom, compassion, and vision to every decision.</p>
+        <button class="btn-outline" style="font-size:.82rem;padding:9px 20px" onclick="openModal('modal-chair')">View Profile</button>
+      </div>
+    </div>
+    <div class="leader-card reveal" style="transition-delay:.15s">
+      <div class="leader-img">
+        <img src="https://images.unsplash.com/photo-1589156191108-c762ff4b96ab?w=500&auto=format&fit=crop&q=80" alt="Secretary Mary Achieng">
+        <div class="leader-role-badge">Secretary</div>
+      </div>
+      <div class="leader-body">
+        <div class="leader-name">Mary Achieng Otieno</div>
+        <p class="leader-desc">Meticulous and deeply dedicated, Mary ensures our records, minutes, and communications reflect the professionalism our chama deserves.</p>
+        <button class="btn-outline" style="font-size:.82rem;padding:9px 20px" onclick="openModal('modal-secretary')">View Profile</button>
+      </div>
+    </div>
+    <div class="leader-card reveal" style="transition-delay:.3s">
+      <div class="leader-img">
+        <img src="https://images.unsplash.com/photo-1614436163996-25cee5f54290?w=500&auto=format&fit=crop&q=80" alt="Accountant Esther Njeri">
+        <div class="leader-role-badge">Accountant</div>
+      </div>
+      <div class="leader-body">
+        <div class="leader-name">Esther Njeri Kamau</div>
+        <p class="leader-desc">A trusted steward of our finances, Esther manages every shilling with transparency, accountability, and a servant's heart.</p>
+        <button class="btn-outline" style="font-size:.82rem;padding:9px 20px" onclick="openModal('modal-accountant')">View Profile</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEMBERS ===== -->
+<section id="members">
+  <div class="reveal">
+    <div class="section-label">Our Circle</div>
+    <h2 class="section-title">The 13 Sisters</h2>
+    <p class="section-subtitle">Each member is a thread in our tapestry — together in Kiambu, we are stronger and more beautiful than any of us alone.</p>
+  </div>
+  <div class="members-top">
+    <div class="members-highlight-card reveal">
+      <div class="mhc-num">13</div>
+      <div class="mhc-label">Sisters in Unity</div>
+      <div class="mhc-divider"></div>
+      <p class="mhc-desc">Bound not by blood, but by love, shared tears, and an unbreakable commitment to each other's children across Kiambu County.</p>
+      <button class="btn-gold" style="margin-top:24px" onclick="openModal('modal-members')">Full Members List</button>
+    </div>
+    <div class="members-grid reveal" style="transition-delay:.2s"></div>
+  </div>
+</section>
+
+<!-- ===== PROGRAMS ===== -->
+<section id="programs">
+  <div class="reveal">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-title">Programs &amp; Activities</h2>
+    <p class="section-subtitle">Our programs are designed to uplift every dimension of life — financial, emotional, social, and spiritual.</p>
+  </div>
+  <div class="programs-grid">
+    <div class="program-card reveal"><div class="prog-icon m"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#800000" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div class="prog-title">Financial Solidarity Fund</div><p class="prog-desc">Monthly contributions of KES 1,500 are pooled and shared among members in rotation, with a portion saved in our collective bank account.</p><button class="prog-link" onclick="openModal('modal-contributions')">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></div>
+    <div class="program-card reveal" style="transition-delay:.1s"><div class="prog-icon p"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><div class="prog-title">Emotional Support Network</div><p class="prog-desc">Regular sharing circles, peer counseling, and prayer sessions to nurture the mental and emotional wellbeing of every member.</p><button class="prog-link" onclick="openModal('modal-support')">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></div>
+    <div class="program-card reveal" style="transition-delay:.2s"><div class="prog-icon g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div><div class="prog-title">Resources for Children</div><p class="prog-desc">We share information, connect families to specialists, therapists, schools, and Kiambu County government support services for children with disabilities.</p><button class="prog-link" onclick="openModal('modal-resources')">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></div>
+    <div class="program-card reveal" style="transition-delay:.3s"><div class="prog-icon gr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><div class="prog-title">Community Advocacy</div><p class="prog-desc">Raising awareness about disability rights, inclusive education, and government policies that affect our children's futures in Kiambu and Kenya.</p><button class="prog-link" onclick="openModal('modal-programs')">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></div>
+    <div class="program-card reveal" style="transition-delay:.1s"><div class="prog-icon m"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#800000" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="prog-title">Savings &amp; Banking</div><p class="prog-desc">A portion of every contribution is saved in a shared bank account, building a safety net for emergencies and future group investments.</p><button class="prog-link" onclick="openModal('modal-bank')">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></div>
+    <div class="program-card reveal" style="transition-delay:.2s"><div class="prog-icon p"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div><div class="prog-title">Monthly Meetings — Kiambu</div><p class="prog-desc">Hosted on a rotating basis at members' homes across Kiambu County every 3rd Saturday — spaces of fellowship, prayer, business, and shared joy.</p><button class="prog-link" onclick="openModal('modal-meetings')">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></div>
+  </div>
+  <div style="text-align:center;margin-top:40px"><button class="btn-primary" onclick="openModal('modal-programs')">View All Programs</button></div>
+</section>
+
+<!-- ===== MEETINGS & CONTRIBUTIONS ===== -->
+<section id="meetings">
+  <div class="reveal" style="text-align:center">
+    <div class="section-label" style="justify-content:center;color:var(--gold)">Coming Together</div>
+    <h2 class="section-title" style="color:var(--gold)">Meetings &amp; Contributions</h2>
+    <p class="section-subtitle" style="color:rgba(255,255,255,.65);margin:0 auto">Every third Saturday across Kiambu County is a sacred appointment — to contribute, connect, and carry each other forward.</p>
+  </div>
+  <div class="meetings-grid">
+    <div class="meeting-main-card reveal">
+      <div class="next-meeting-label"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="#D4AF37"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Next Meeting</div>
+      <div id="nextMeetingDate">Calculating...</div>
+      <div class="countdown-grid">
+        <div class="countdown-block"><div class="countdown-num" id="cdDays">--</div><div class="countdown-unit">Days</div></div>
+        <div class="countdown-block"><div class="countdown-num" id="cdHours">--</div><div class="countdown-unit">Hours</div></div>
+        <div class="countdown-block"><div class="countdown-num" id="cdMins">--</div><div class="countdown-unit">Minutes</div></div>
+        <div class="countdown-block"><div class="countdown-num" id="cdSecs">--</div><div class="countdown-unit">Seconds</div></div>
+      </div>
+      <div class="meeting-info-list">
+        <div class="mi-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Every 3rd Saturday of the month</div>
+        <div class="mi-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Rotating homes — Kiambu County</div>
+        <div class="mi-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Starts at 10:00 AM</div>
+        <div class="mi-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> All 13 members expected</div>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap">
+        <a href="https://wa.me/254712883849" target="_blank" class="btn-whatsapp" style="font-size:.88rem">Join WhatsApp for Updates</a>
+        <button class="btn-outline" style="border-color:rgba(212,175,55,.5);color:var(--gold);font-size:.88rem" onclick="openModal('modal-meetings')">Meeting Details</button>
+      </div>
+    </div>
+    <div class="contrib-cards reveal" style="transition-delay:.2s">
+      <div class="contrib-card"><div class="cc-label">Monthly Contribution</div><div class="cc-value">KES 1,500</div><p class="cc-desc">Every member contributes KES 1,500 at each monthly meeting — on time, with joy, and in love.</p><div class="progress-bar-wrap"><div style="display:flex;justify-content:space-between;font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:6px"><span>Collection Rate</span><span>100%</span></div><div class="progress-bar-track"><div class="progress-bar-fill" style="width:100%"></div></div></div></div>
+      <div class="contrib-card"><div class="cc-label">Total Monthly Pool</div><div class="cc-value">KES 19,500</div><p class="cc-desc">13 members × KES 1,500 = KES 19,500 collected each month, shared and saved for our community.</p></div>
+      <div class="contrib-card"><div class="cc-label">Savings Account</div><div class="cc-value" style="font-size:1.3rem">Growing in 2026</div><p class="cc-desc">A dedicated portion is deposited into our collective bank account for emergencies and investments.</p><button class="btn-gold" style="margin-top:16px;font-size:.82rem" onclick="openModal('modal-bank')">Bank Details</button></div>
+      <div class="contrib-card"><div class="cc-label">2026 Contribution Update</div><div style="color:rgba(255,255,255,.8);font-size:.88rem;margin-top:8px">Shares are distributed in rotation. The 2026 AGM confirmed continued KES 1,500 monthly contribution for all 13 members.</div><button class="btn-outline" style="border-color:rgba(212,175,55,.4);color:var(--gold);margin-top:16px;font-size:.82rem" onclick="openModal('modal-contributions')">View Details</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials">
+  <div class="reveal" style="text-align:center">
+    <div class="section-label" style="justify-content:center">Voices from the Circle</div>
+    <h2 class="section-title">What Our Sisters Say</h2>
+  </div>
+  <div class="testi-slider">
+    <div class="testi-track" id="testiTrack">
+      <div class="testi-card"><div class="testi-inner"><div class="testi-quote-icon"><svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div><div><p class="testi-text">Before I found Mothers of Destiny in Kiambu, I cried alone every night wondering how I would manage. These women gave me back my strength. They gave my son a community that sees him, not his wheelchair.</p><div class="testi-author"><div class="testi-avatar">G</div><div><div class="testi-name">Grace W. — Kiambu</div><div class="testi-role">Member since 2013</div></div></div></div></div></div>
+      <div class="testi-card"><div class="testi-inner"><div class="testi-quote-icon"><svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div><div><p class="testi-text">The monthly contribution saved me during the most difficult medical emergency with my daughter. Within days, the full pool was in my hands. I had 12 mothers holding me up. That is the power of this chama.</p><div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,#6C5CE7,#3d0050)">M</div><div><div class="testi-name">Mary A. — Kiambu</div><div class="testi-role">Member since 2015</div></div></div></div></div></div>
+      <div class="testi-card"><div class="testi-inner"><div class="testi-quote-icon"><svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div><div><p class="testi-text">Our 13th Anniversary Gala in 2026 was the most emotional night. Thirteen years of meetings in Kiambu, thirteen years of tears and laughter — and we are still standing, stronger than ever.</p><div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,#D4AF37,#800000)">E</div><div><div class="testi-name">Esther N. — Kiambu</div><div class="testi-role">Member since 2014</div></div></div></div></div></div>
+      <div class="testi-card"><div class="testi-inner"><div class="testi-quote-icon"><svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div><div><p class="testi-text">This chama connected me to a speech therapist I could never have afforded alone. They shared resources, contacts, and even accompanied me to the hospital in Kiambu. Who does that? Sisters do.</p><div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,#2ECC71,#0a4a2a)">F</div><div><div class="testi-name">Faith K. — Kiambu</div><div class="testi-role">Member since 2017</div></div></div></div></div></div>
+    </div>
+    <div class="testi-nav" id="testiNav"></div>
+    <div class="testi-arrows">
+      <button class="testi-arrow" onclick="moveTesti(-1)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+      <button class="testi-arrow" onclick="moveTesti(1)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:32px"><button class="btn-outline" onclick="openModal('modal-testimonials')">Read All Testimonials</button></div>
+</section>
+
+<!-- ===== TIMELINE ===== -->
+<section id="timeline-section">
+  <div class="reveal" style="text-align:center">
+    <div class="section-label" style="justify-content:center">Our Journey</div>
+    <h2 class="section-title">A Decade of Love in Kiambu</h2>
+    <p class="section-subtitle" style="margin:0 auto">Every year has added another layer of love, growth, and shared triumph to our story.</p>
+  </div>
+  <div class="timeline">
+    <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><div class="tl-year">2013</div><div class="tl-title">Founded with Faith in Kiambu</div><p class="tl-desc">A small group of mothers met for the first time in Kiambu, finding comfort in shared experience.</p></div></div>
+    <div class="tl-item right"><div class="tl-dot"></div><div class="tl-content" style="margin-left:auto"><div class="tl-year">2015</div><div class="tl-title">Formal Structure Established</div><p class="tl-desc">Elected leadership, formalized contribution system, and opened a group bank account in Kiambu.</p></div></div>
+    <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><div class="tl-year">2017</div><div class="tl-title">Reached 10 Members</div><p class="tl-desc">Growth through word of mouth among Kiambu mothers who felt alone and found their way to this circle.</p></div></div>
+    <div class="tl-item right"><div class="tl-dot"></div><div class="tl-content" style="margin-left:auto"><div class="tl-year">2019</div><div class="tl-title">Community Outreach Begun</div><p class="tl-desc">Started awareness events across Kiambu and connected families to specialists and government services.</p></div></div>
+    <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><div class="tl-year">2021</div><div class="tl-title">Resilience Through COVID</div><p class="tl-desc">Continued supporting members during the pandemic via M-Pesa and virtual check-ins across Kiambu.</p></div></div>
+    <div class="tl-item right"><div class="tl-dot"></div><div class="tl-content" style="margin-left:auto"><div class="tl-year">2025</div><div class="tl-title">Year-End Gala — 12 Years!</div><p class="tl-desc">Celebrated 12 years with our first ever formal awards ceremony and dinner in Kiambu Town.</p></div></div>
+    <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><div class="tl-year">2026</div><div class="tl-title">13th Anniversary — Still Rising</div><p class="tl-desc">Celebrated 13 years with a gala, AGM, and this new website. 13 strong, Kiambu proud, future bright!</p></div></div>
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER ===== -->
+<section id="newsletter">
+  <div class="newsletter-inner reveal-up">
+    <div class="section-label" style="justify-content:center;color:var(--gold)">Stay Connected</div>
+    <h2>Get Our 2026 Updates</h2>
+    <p>Receive news about our Kiambu meetings, ceremonies, events, and resources for families with disabled children directly to your inbox.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Your email address" aria-label="Email">
+      <button class="btn-gold" onclick="handleNewsletter(this)">Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="reveal">
+    <div class="section-label">Reach Out</div>
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle">Whether you want to join, donate, volunteer, or simply say hello from Kiambu or anywhere in Kenya — we are always here for you.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <div class="ci-item"><div class="ci-icon-wrap m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#800000" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5 19.79 19.79 0 0 1 1.61 5a2 2 0 0 1 1.99-2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.4a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17.92z"/></svg></div><div><div class="ci-label">WhatsApp</div><div class="ci-value">+254 712 883 849</div></div></div>
+      <div class="ci-item"><div class="ci-icon-wrap p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="ci-label">Location</div><div class="ci-value">Kiambu County, Kenya</div></div></div>
+      <div class="ci-item"><div class="ci-icon-wrap g"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div><div><div class="ci-label">Monthly Meetings</div><div class="ci-value">Every 3rd Saturday — Kiambu</div></div></div>
+      <div class="wa-cta">
+        <h3>Join Our WhatsApp Group</h3>
+        <p>Stay updated on Kiambu meetings, ceremonies, events, and connect with our sisters in real time.</p>
+        <a href="https://wa.me/254712883849" target="_blank" class="btn-whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Open WhatsApp Chat
+        </a>
+        <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+          <button class="btn-outline" style="border-color:rgba(255,255,255,.3);color:var(--white);font-size:.82rem" onclick="openModal('modal-volunteer')">Volunteer</button>
+          <button class="btn-outline" style="border-color:rgba(255,255,255,.3);color:var(--white);font-size:.82rem" onclick="openModal('modal-donations')">Donate</button>
+        </div>
+      </div>
+    </div>
+    <div class="quick-form reveal" style="transition-delay:.2s">
+      <h3>Send a Message</h3>
+      <div class="form-group"><label class="form-label">Full Name</label><input type="text" class="form-input" placeholder="Your name"></div>
+      <div class="form-group"><label class="form-label">Phone / Email</label><input type="text" class="form-input" placeholder="Your contact"></div>
+      <div class="form-group"><label class="form-label">Subject</label><select class="form-select"><option>General Inquiry</option><option>Join Membership</option><option>Volunteer</option><option>Donation</option><option>Resources for My Child</option></select></div>
+      <div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" placeholder="Write your message here..."></textarea></div>
+      <button class="btn-primary" style="width:100%;justify-content:center" onclick="handleContactForm(this)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Send Message</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px">
+        <div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--maroon),var(--purple));display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <div><div style="font-family:'Playfair Display',serif;font-weight:700;color:var(--white)">Mothers of Destiny</div><div style="font-size:.65rem;color:var(--gold);letter-spacing:1.5px">CHAMA · KIAMBU · EST. 2013</div></div>
+      </div>
+      <p>A sisterhood of 13 mothers in Kiambu County, Kenya — bound by love, united in purpose, empowering each other since 2013.</p>
+      <a href="https://wa.me/254712883849" target="_blank" style="display:inline-flex;align-items:center;gap:6px;margin-top:20px;font-size:.85rem;color:var(--gold)"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg> +254 712 883 849</a>
+    </div>
+    <div class="footer-col"><h4>About Us</h4><div class="footer-links"><button onclick="openModal('modal-about')">Our Story</button><button onclick="openModal('modal-mission')">Mission</button><button onclick="openModal('modal-vision')">Vision</button><button onclick="openModal('modal-members')">Members</button><button onclick="openModal('modal-chair')">Leadership</button></div></div>
+    <div class="footer-col"><h4>Programs</h4><div class="footer-links"><button onclick="openModal('modal-contributions')">Contributions</button><button onclick="openModal('modal-bank')">Savings</button><button onclick="openModal('modal-support')">Support</button><button onclick="openModal('modal-resources')">Resources</button><button onclick="openModal('modal-meetings')">Meetings</button></div></div>
+    <div class="footer-col"><h4>Get Involved</h4><div class="footer-links"><button onclick="openModal('modal-membership')">Join the Chama</button><button onclick="openModal('modal-volunteer')">Volunteer</button><button onclick="openModal('modal-donations')">Donate</button><button onclick="openModal('modal-contact')">Contact Us</button><button onclick="openModal('modal-faq')">FAQ</button><button onclick="openModal('modal-blog')">2026 Updates</button></div></div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Mothers of Destiny Chama · Kiambu County, Kenya · Founded 2013 · Made with love.</div>
+    <div class="footer-legal"><button onclick="openModal('modal-privacy')">Privacy Policy</button><button onclick="openModal('modal-terms')">Terms</button><button onclick="openModal('modal-faq')">FAQ</button></div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING WHATSAPP ===== -->
+<a id="floatWhatsapp" href="https://wa.me/254712883849" target="_blank" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+<!-- ===================== ALL 25 MODALS ===================== -->
+
+<!-- MODAL: About Us -->
+<div class="modal-overlay" id="modal-about" onclick="handleOverlayClick(event,'modal-about')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">About Mothers of Destiny</h2><div class="modal-subtitle">Kiambu County · Est. 2013</div></div><button class="modal-close" onclick="closeModal('modal-about')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div style="border-radius:var(--radius-md);overflow:hidden;height:180px;margin-bottom:28px"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&auto=format&fit=crop&q=80" alt="Community mothers" style="width:100%;height:100%;object-fit:cover"></div><div class="modal-section"><h3>Who We Are</h3><p>Mothers of Destiny is a community-based chama (savings and support group) founded in 2013 in Kiambu County, Kenya. What began as an informal gathering of women sharing similar struggles has grown into a structured, deeply loving community of 13 members based across Kiambu County.</p><p>Each of our members is a mother of a child with a disability. We come from different backgrounds within Kiambu but we are united by the most powerful force in the world: a mother's love.</p></div><div class="modal-divider"></div><div class="modal-section"><h3>What We Do</h3><p>We meet every third Saturday of the month at rotating members' homes across Kiambu. These gatherings are our heartbeat — a space to contribute financially, support emotionally, pray together, share resources, and celebrate each other's victories.</p><ul><li>Monthly contributions of KES 1,500 per member</li><li>Pool sharing among members in rotation</li><li>Group savings deposited in a joint bank account</li><li>Emotional support and peer counseling</li><li>Resource sharing for disability care in Kiambu County</li><li>Community advocacy for inclusive policies in Kenya</li></ul></div><div class="modal-divider"></div><div class="modal-section"><h3>Our Core Values</h3><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><span class="modal-tag">Love</span><span class="modal-tag">Unity</span><span class="modal-tag">Dignity</span><span class="modal-tag">Transparency</span><span class="modal-tag">Faith</span><span class="modal-tag">Resilience</span><span class="modal-tag">Inclusion</span><span class="modal-tag">Hope</span><span class="modal-tag">Kiambu Pride</span></div></div><div style="text-align:center;margin-top:32px"><a href="https://wa.me/254712883849" target="_blank" class="btn-whatsapp">Connect With Us on WhatsApp</a></div></div></div></div>
+
+<!-- MODAL: Our Story -->
+<div class="modal-overlay" id="modal-story" onclick="handleOverlayClick(event,'modal-story')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Our Story Since 2013</h2><div class="modal-subtitle">A Kiambu journey of love, tears, and triumph</div></div><button class="modal-close" onclick="closeModal('modal-story')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>How It Began in Kiambu</h3><p>In 2013, a mother named Grace sat in a Kiambu hospital waiting room, watching other mothers cry alone — just as she had cried alone for years. That day, she introduced herself to two other mothers. They exchanged numbers. They met for tea in Kiambu Town. They told their stories. In those stories, they found themselves.</p></div><div class="modal-divider"></div><div class="modal-section"><h3>The First Meeting</h3><p>By mid-2013, the group had grown to six women meeting informally in Grace's home in Kiambu. They brought food, they prayed, they listened. A suggestion was made: "What if we each put aside a small amount each month — and give it to one of us?" That simple idea became the foundation of Mothers of Destiny.</p></div><div class="modal-divider"></div><div class="modal-section"><h3>Growth, Structure &amp; 2026</h3><p>Today, Mothers of Destiny stands with 13 members across Kiambu County, a growing savings account, over a decade of meetings, and a beautiful 13th Anniversary Gala celebrated in March 2026. We are small but mighty. We are imperfect but faithful. We are Mothers of Destiny.</p></div></div></div></div>
+
+<!-- MODAL: Mission -->
+<div class="modal-overlay" id="modal-mission" onclick="handleOverlayClick(event,'modal-mission')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Our Mission</h2><div class="modal-subtitle">The purpose that drives every meeting and contribution</div></div><button class="modal-close" onclick="closeModal('modal-mission')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-banner mb1" style="font-size:1rem;text-align:center;padding:20px">"To empower mothers of children with disabilities in Kiambu through financial solidarity, emotional support, and shared resources — so that no mother walks this journey alone."</div><div class="modal-section"><h3>How We Live Our Mission in 2026</h3><ul><li>Financial Empowerment: KES 1,500 monthly contributions pooled and shared in rotation</li><li>Emotional Support: Monthly safe-space meetings in Kiambu homes</li><li>Shared Resources: Therapists, schools, government grants, support services</li><li>Advocacy: Raising awareness about disability rights in Kiambu County</li><li>Faith &amp; Prayer: Grounding our work in spiritual strength</li></ul></div></div></div></div>
+
+<!-- MODAL: Vision -->
+<div class="modal-overlay" id="modal-vision" onclick="handleOverlayClick(event,'modal-vision')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Our Vision</h2><div class="modal-subtitle">The future we are building in Kiambu and beyond</div></div><button class="modal-close" onclick="closeModal('modal-vision')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-banner mb2" style="font-size:1rem;padding:20px;text-align:center">"A Kenya — starting right here in Kiambu — where every mother of a child with a disability is empowered, supported, and celebrated."</div><div class="modal-section"><h3>Our 2026 Vision Goals</h3><ul><li>Strengthen financial base to provide larger support by end of 2026</li><li>Grow membership to reach more isolated mothers in Kiambu County</li><li>Establish partnerships with Kiambu County hospital and NGOs</li><li>Advocate for better disability support policies in Kiambu</li><li>Create a resource library accessible to all Kiambu families</li></ul></div></div></div></div>
+
+<!-- MODAL: Chair Lady -->
+<div class="modal-overlay" id="modal-chair" onclick="handleOverlayClick(event,'modal-chair')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Chair Lady Profile</h2><div class="modal-subtitle">Leadership with grace and wisdom</div></div><button class="modal-close" onclick="closeModal('modal-chair')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="leader-modal-profile"><div class="lmp-avatar" style="background:linear-gradient(135deg,#800000,#a0005a)"><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=200&auto=format&fit=crop&q=80" alt="Grace Wanjiku"></div><div><div class="lmp-name">Grace Wanjiku Mwangi</div><span class="lmp-role">Chair Lady</span><p class="lmp-bio">Grace has been the founding heart of Mothers of Destiny since 2013 in Kiambu. As a mother of a son with cerebral palsy, she knows intimately the journey every member walks. Her leadership is defined by empathy, firmness, and an unwavering belief that every mother deserves to be seen and honored.</p></div></div><div class="modal-section"><h3>Responsibilities</h3><ul><li>Presiding over all monthly Kiambu meetings</li><li>Representing the chama in external engagements</li><li>Ensuring the group's values are upheld</li><li>Mediating disputes with fairness and compassion</li></ul></div><div class="modal-divider"></div><div class="modal-section"><h3>A Message from Grace (2026)</h3><p style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:1.1rem">"Thirteen years in Kiambu. Thirteen years of showing up for each other. What we have built is not just a chama — it is a home for mothers who needed one."</p></div><div style="text-align:center;margin-top:24px"><a href="https://wa.me/254712883849" target="_blank" class="btn-whatsapp" style="font-size:.88rem">Send a Message</a></div></div></div></div>
+
+<!-- MODAL: Secretary -->
+<div class="modal-overlay" id="modal-secretary" onclick="handleOverlayClick(event,'modal-secretary')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Secretary Profile</h2><div class="modal-subtitle">The keeper of our records and voice</div></div><button class="modal-close" onclick="closeModal('modal-secretary')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="leader-modal-profile"><div class="lmp-avatar" style="background:linear-gradient(135deg,#3d0050,#6C5CE7)"><img src="https://images.unsplash.com/photo-1589156191108-c762ff4b96ab?w=200&auto=format&fit=crop&q=80" alt="Mary Achieng"></div><div><div class="lmp-name">Mary Achieng Otieno</div><span class="lmp-role">Secretary</span><p class="lmp-bio">Mary joined the chama in 2015 and quickly became indispensable. A mother of twins — one of whom has autism — she brings both personal depth and professional precision to her Kiambu-based role. She organized our 2026 AGM single-handedly.</p></div></div><div class="modal-section"><h3>Responsibilities</h3><ul><li>Recording and distributing meeting minutes</li><li>Managing all official chama correspondence</li><li>Maintaining the Kiambu membership register</li><li>Coordinating meeting logistics and communications</li></ul></div></div></div></div>
+
+<!-- MODAL: Accountant -->
+<div class="modal-overlay" id="modal-accountant" onclick="handleOverlayClick(event,'modal-accountant')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Accountant Profile</h2><div class="modal-subtitle">Trusted steward of our financial resources</div></div><button class="modal-close" onclick="closeModal('modal-accountant')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="leader-modal-profile"><div class="lmp-avatar" style="background:linear-gradient(135deg,#1a3a00,#2ECC71)"><img src="https://images.unsplash.com/photo-1614436163996-25cee5f54290?w=200&auto=format&fit=crop&q=80" alt="Esther Njeri"></div><div><div class="lmp-name">Esther Njeri Kamau</div><span class="lmp-role">Accountant</span><p class="lmp-bio">Esther holds the purse of our chama with both hands and a transparent heart. A professional bookkeeper, she volunteered her skills in 2016. In 2026, she presented the clearest financial report in the chama's history at our AGM in Kiambu.</p></div></div><div class="modal-section"><h3>Responsibilities</h3><ul><li>Collecting and recording all monthly contributions</li><li>Managing the Kiambu group bank account</li><li>Preparing monthly and annual financial statements</li><li>Overseeing the distribution of pool shares</li></ul></div></div></div></div>
+
+<!-- MODAL: Members List -->
+<div class="modal-overlay" id="modal-members" onclick="handleOverlayClick(event,'modal-members')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Our 13 Members</h2><div class="modal-subtitle">Kiambu County — Active 2026</div></div><button class="modal-close" onclick="closeModal('modal-members')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><table class="members-table"><thead><tr><th>#</th><th>Name</th><th>Since</th><th>Status 2026</th></tr></thead><tbody><tr><td>1</td><td>Grace Wanjiku Mwangi</td><td>2013</td><td><span class="status-active">Active</span></td></tr><tr><td>2</td><td>Mary Achieng Otieno</td><td>2015</td><td><span class="status-active">Active</span></td></tr><tr><td>3</td><td>Esther Njeri Kamau</td><td>2016</td><td><span class="status-active">Active</span></td></tr><tr><td>4</td><td>Faith Wambui Kariuki</td><td>2017</td><td><span class="status-active">Active</span></td></tr><tr><td>5</td><td>Agnes Muthoni Kirima</td><td>2014</td><td><span class="status-active">Active</span></td></tr><tr><td>6</td><td>Sarah Adhiambo Ouma</td><td>2018</td><td><span class="status-active">Active</span></td></tr><tr><td>7</td><td>Mercy Wairimu Ndungu</td><td>2019</td><td><span class="status-active">Active</span></td></tr><tr><td>8</td><td>Rose Chemutai Sang</td><td>2020</td><td><span class="status-active">Active</span></td></tr><tr><td>9</td><td>Joyce Njambi Waweru</td><td>2021</td><td><span class="status-active">Active</span></td></tr><tr><td>10</td><td>Beatrice Auma Ochola</td><td>2021</td><td><span class="status-active">Active</span></td></tr><tr><td>11</td><td>Winnie Chepkoech Bett</td><td>2022</td><td><span class="status-active">Active</span></td></tr><tr><td>12</td><td>Lilian Mwende Mutua</td><td>2022</td><td><span class="status-active">Active</span></td></tr><tr><td>13</td><td>Diana Wanjiru Gichuki</td><td>2023</td><td><span class="status-active">Active</span></td></tr></tbody></table><div style="background:rgba(128,0,0,.05);border-radius:12px;padding:16px;margin-top:20px;font-size:.87rem;color:var(--text-light)">All names are representative. Member information is kept confidential and shared only with permission. All 13 members are based in Kiambu County as of 2026.</div></div></div></div>
+
+<!-- MODAL: Contributions -->
+<div class="modal-overlay" id="modal-contributions" onclick="handleOverlayClick(event,'modal-contributions')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Contribution System 2026</h2><div class="modal-subtitle">How our financial solidarity works</div></div><button class="modal-close" onclick="closeModal('modal-contributions')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-banner mb3">KES 1,500 / Month · Confirmed 2026 AGM</div><div class="modal-section"><h3>The Contribution Model</h3><p>Every member contributes KES 1,500 at each monthly meeting in Kiambu. With 13 members, the total monthly pool is KES 19,500. The 2026 Annual General Meeting confirmed this amount remains unchanged.</p><ul><li>Pool Sharing (Merry-Go-Round): A portion is shared among members in rotation</li><li>Group Savings: A portion is deposited into the Kiambu group bank account</li></ul></div><div class="modal-section"><h3>2026 Contribution Summary</h3><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px"><div style="background:var(--cream);border-radius:12px;padding:16px;text-align:center"><div style="font-size:1.5rem;font-weight:800;font-family:'Playfair Display',serif;color:var(--maroon)">KES 1,500</div><div style="font-size:.78rem;color:var(--text-light)">Per Member / Month</div></div><div style="background:var(--cream);border-radius:12px;padding:16px;text-align:center"><div style="font-size:1.5rem;font-weight:800;font-family:'Playfair Display',serif;color:var(--purple)">KES 19,500</div><div style="font-size:.78rem;color:var(--text-light)">Total Monthly Pool</div></div></div></div></div></div></div>
+
+<!-- MODAL: Bank & Savings -->
+<div class="modal-overlay" id="modal-bank" onclick="handleOverlayClick(event,'modal-bank')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Bank &amp; Savings</h2><div class="modal-subtitle">Our collective financial safety net — Kiambu</div></div><button class="modal-close" onclick="closeModal('modal-bank')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>Our Bank Account</h3><p>Mothers of Destiny maintains a joint savings account at a registered Kenyan bank accessible from Kiambu. The account is co-signatory — requiring signatures from both the Chair Lady and Accountant for any withdrawal.</p></div><div class="modal-section"><h3>2026 Savings Goals</h3><ul><li>Emergency fund for members facing sudden financial crises</li><li>Medical emergencies for members' children in Kiambu</li><li>Group investments and income-generating activities</li><li>New 2026 target: build a 6-month emergency reserve</li></ul></div><div class="modal-section"><h3>Transparency</h3><p>Esther presents a written financial report at every meeting. Members may request bank statements at any time. The 2026 AGM confirmed financial health and set new savings targets.</p></div></div></div></div>
+
+<!-- MODAL: Programs -->
+<div class="modal-overlay" id="modal-programs" onclick="handleOverlayClick(event,'modal-programs')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">All Programs &amp; Activities</h2><div class="modal-subtitle">How we serve our members and Kiambu community</div></div><button class="modal-close" onclick="closeModal('modal-programs')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>Core Programs</h3><ul><li>Financial Solidarity (Merry-Go-Round): Monthly KES 1,500 contributions pooled and shared</li><li>Group Savings: Building emergency fund through regular Kiambu bank deposits</li><li>Emotional Support Circles: Structured sharing during every meeting</li><li>Prayer and Spiritual Nourishment: Every meeting opens and closes in prayer</li><li>Resource Sharing: Therapists, schools, government services across Kiambu County</li><li>Community Outreach: Disability awareness events in Kiambu</li></ul></div><div class="modal-section"><h3>2026 New Programs</h3><ul><li>Skills training for members (started January 2026)</li><li>First annual Children's Day for all members' children — planned for 2026</li><li>Collaboration with Kiambu County Hospital disability unit</li><li>Scholarship fund planning begun at 2026 AGM</li></ul></div></div></div></div>
+
+<!-- MODAL: Support Services -->
+<div class="modal-overlay" id="modal-support" onclick="handleOverlayClick(event,'modal-support')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Emotional Support Services</h2><div class="modal-subtitle">Because every mother needs to be held too</div></div><button class="modal-close" onclick="closeModal('modal-support')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>Our Approach</h3><p>We believe a mother who is emotionally well can better care for her child. Our peer-led support model is rooted in dignity and lived experience. We do not replace professional counseling — but we offer something irreplaceable: unconditional sisterhood in Kiambu.</p></div><div class="modal-section"><h3>What We Offer in 2026</h3><ul><li>Monthly sharing circles at every Kiambu meeting</li><li>One-on-one peer support between members</li><li>WhatsApp group for daily encouragement and prayer</li><li>Emergency home visits for members in crisis across Kiambu</li><li>Connections to professional counselors when needed</li><li>Celebration of members' milestones and victories</li></ul></div></div></div></div>
+
+<!-- MODAL: Resources -->
+<div class="modal-overlay" id="modal-resources" onclick="handleOverlayClick(event,'modal-resources')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Resources for Children with Disabilities</h2><div class="modal-subtitle">Tools and contacts from Kiambu and Kenya</div></div><button class="modal-close" onclick="closeModal('modal-resources')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>Kiambu County Government Support</h3><ul><li>Kiambu County Hospital — disability unit referrals</li><li>NCPWD registration for persons with disabilities</li><li>Inua Jamii Cash Transfers for vulnerable households</li></ul></div><div class="modal-section"><h3>Therapy &amp; Healthcare in Kiambu</h3><ul><li>Physiotherapy at Kiambu Level 5 Hospital</li><li>Speech therapy referral contacts (ask at meetings)</li><li>Occupational therapy resources shared among members</li><li>Assistive devices programs through NCPWD</li></ul></div><div class="modal-section"><h3>Education — Kiambu County Schools</h3><ul><li>Special needs schools within Kiambu County</li><li>Inclusive classroom programs at local primary schools</li><li>KISE resources available for Kiambu families</li></ul></div><div style="text-align:center;margin-top:24px"><a href="https://wa.me/254712883849" target="_blank" class="btn-primary" style="font-size:.88rem">Ask Us for More Kiambu Resources</a></div></div></div></div>
+
+<!-- MODAL: Meetings Details -->
+<div class="modal-overlay" id="modal-meetings" onclick="handleOverlayClick(event,'modal-meetings')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Meeting Details</h2><div class="modal-subtitle">Our sacred monthly gathering across Kiambu</div></div><button class="modal-close" onclick="closeModal('modal-meetings')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>When &amp; Where — 2026</h3><p>Meetings are held on the <strong>third Saturday of every month</strong> at rotating members' homes across Kiambu County. The 2026 meeting schedule is shared in advance via our WhatsApp group.</p></div><div class="modal-section"><h3>2026 Typical Meeting Agenda</h3><ul><li>Opening prayer and welcome</li><li>Minutes of the previous meeting</li><li>Financial report (Esther — contributions &amp; savings)</li><li>2026 goals check-in</li><li>Sharing and emotional support circle</li><li>Resource and information sharing</li><li>Any other business</li><li>Collection of contributions</li><li>Next meeting host announcement</li><li>Closing prayer and fellowship</li></ul></div><div style="text-align:center;margin-top:24px"><a href="https://wa.me/254712883849" target="_blank" class="btn-whatsapp">Join WhatsApp for Updates</a></div></div></div></div>
+
+<!-- MODAL: Events -->
+<div class="modal-overlay" id="modal-events" onclick="handleOverlayClick(event,'modal-events')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">2026 Events Calendar</h2><div class="modal-subtitle">Kiambu ceremonies and upcoming meetings</div></div><button class="modal-close" onclick="closeModal('modal-events')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body">
+  <div class="event-item"><div class="ei-date"><div class="ei-day">21</div><div class="ei-month">Jun</div></div><div><div class="ei-title">June Monthly Meeting — Kiambu</div><p class="ei-desc">Regular June monthly chama meeting. Host TBA via WhatsApp. Contributions, sharing &amp; fellowship.</p></div></div>
+  <div class="event-item"><div class="ei-date"><div class="ei-day">19</div><div class="ei-month">Jul</div></div><div><div class="ei-title">July Monthly Meeting — Kiambu</div><p class="ei-desc">July gathering. Mid-year financial review and progress check on 2026 savings goals.</p></div></div>
+  <div class="event-item"><div class="ei-date"><div class="ei-day">16</div><div class="ei-month">Aug</div></div><div><div class="ei-title">August Meeting + Children's Activity Day</div><p class="ei-desc">Special meeting combining regular chama business with a fun activity for members' children in Kiambu.</p></div></div>
+  <div class="event-item"><div class="ei-date"><div class="ei-day">3</div><div class="ei-month">Dec</div></div><div><div class="ei-title">International Day of Persons with Disabilities</div><p class="ei-desc">We observe this global day with awareness activities and celebration of our children across Kiambu.</p></div></div>
+  <div class="event-item"><div class="ei-date"><div class="ei-day">20</div><div class="ei-month">Dec</div></div><div><div class="ei-title">2026 Year-End Gala &amp; Awards — Kiambu</div><p class="ei-desc">Our annual celebration of the year's achievements, contributions, and growth as a Kiambu family.</p></div></div>
+</div></div></div>
+
+<!-- MODAL: Gallery -->
+<div class="modal-overlay" id="modal-gallery" onclick="handleOverlayClick(event,'modal-gallery')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Our Gallery</h2><div class="modal-subtitle">Moments from our Kiambu journey together</div></div><button class="modal-close" onclick="closeModal('modal-gallery')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><p style="margin-bottom:20px">Our gallery captures the warmth, joy, and spirit of our Kiambu sisterhood across 13 years and our 2026 ceremonies.</p><div class="modal-gallery">
+  <div class="modal-gallery-item"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&auto=format&fit=crop&q=80" alt="Community gathering"></div>
+  <div class="modal-gallery-item"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400&auto=format&fit=crop&q=80" alt="Mothers supporting each other"></div>
+  <div class="modal-gallery-item"><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&auto=format&fit=crop&q=80" alt="Prayer circle"></div>
+  <div class="modal-gallery-item"><img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=400&auto=format&fit=crop&q=80" alt="Children celebration"></div>
+  <div class="modal-gallery-item"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=400&auto=format&fit=crop&q=80" alt="Anniversary ceremony 2026"></div>
+  <div class="modal-gallery-item"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=400&auto=format&fit=crop&q=80" alt="Year-end gala"></div>
+</div><div style="text-align:center;margin-top:28px"><a href="https://wa.me/254712883849" target="_blank" class="btn-primary" style="font-size:.88rem">Share Photos via WhatsApp</a></div></div></div></div>
+
+<!-- MODAL: Testimonials -->
+<div class="modal-overlay" id="modal-testimonials" onclick="handleOverlayClick(event,'modal-testimonials')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Member Testimonials</h2><div class="modal-subtitle">Voices from our Kiambu circle — 2026</div></div><button class="modal-close" onclick="closeModal('modal-testimonials')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><p style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:1.1rem;border-left:3px solid var(--maroon);padding-left:16px;margin-bottom:20px">"Before I found Mothers of Destiny in Kiambu, I cried alone every night. These women gave me back my strength." — Grace W., 2013</p><p style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:1.1rem;border-left:3px solid var(--purple);padding-left:16px;margin-bottom:20px">"The monthly contribution saved me during the most difficult medical emergency. Within days, the full pool was in my hands." — Mary A., 2015</p><p style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:1.1rem;border-left:3px solid var(--gold-dark);padding-left:16px;margin-bottom:20px">"Our 13th Anniversary Gala in 2026 was the most emotional night. Thirteen years in Kiambu — and we are still standing, stronger than ever." — Esther N., 2014</p><p style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:1.1rem;border-left:3px solid var(--green-dark);padding-left:16px">"This chama connected me to a speech therapist I could never have afforded alone. These are my sisters in Kiambu." — Faith K., 2017</p></div></div></div></div>
+
+<!-- MODAL: Donations -->
+<div class="modal-overlay" id="modal-donations" onclick="handleOverlayClick(event,'modal-donations')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Support Us with a Donation</h2><div class="modal-subtitle">Every contribution transforms a Kiambu mother's life</div></div><button class="modal-close" onclick="closeModal('modal-donations')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>Why Donate in 2026?</h3><p>Donations to Mothers of Destiny go directly toward supporting our Kiambu members and their children — emergency assistance, therapy resources, and the 2026 Children's Activity Day.</p></div><div class="modal-section"><h3>How to Donate</h3><div class="donation-method"><div class="dm-icon" style="background:rgba(128,0,0,.1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#800000" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5 19.79 19.79 0 0 1 1.61 5a2 2 0 0 1 1.99-2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.4a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17.92z"/></svg></div><div><div class="dm-label">M-Pesa — Kiambu</div><div class="dm-detail">Send to: +254 712 883 849 — Account: Mothers of Destiny</div></div></div><div class="donation-method"><div class="dm-icon" style="background:rgba(37,211,102,.1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></div><div><div class="dm-label">WhatsApp First</div><div class="dm-detail">Message us to confirm before donating: +254 712 883 849</div></div></div></div></div></div></div>
+
+<!-- MODAL: Volunteer -->
+<div class="modal-overlay" id="modal-volunteer" onclick="handleOverlayClick(event,'modal-volunteer')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Volunteer With Us</h2><div class="modal-subtitle">Lend your skills to Kiambu mothers &amp; children</div></div><button class="modal-close" onclick="closeModal('modal-volunteer')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>How You Can Help in 2026</h3><ul><li>Professional Services: Counselors, doctors, therapists, lawyers in Kiambu area</li><li>Skills Training: Digital literacy, business skills, crafts for our members</li><li>Children's Activity Day: Help organize our first annual Kiambu children's day</li><li>Awareness: Share our story and help us reach more Kiambu mothers</li></ul></div><div class="modal-section"><h3>Volunteer Registration</h3><div class="modal-form"><div class="form-group"><label class="form-label">Your Name</label><input type="text" class="form-input" placeholder="Full name"></div><div class="form-group"><label class="form-label">Phone / WhatsApp</label><input type="text" class="form-input" placeholder="+254..."></div><div class="form-group"><label class="form-label">Skills / Profession</label><input type="text" class="form-input" placeholder="e.g. Nurse, Teacher, Counselor"></div><div class="form-group"><label class="form-label">How would you like to help?</label><textarea class="form-textarea" placeholder="Tell us..."></textarea></div><button class="btn-primary" style="width:100%;justify-content:center" onclick="handleForm(this,'Thank you! We will reach out to you via WhatsApp.')">Submit Volunteer Form</button></div></div></div></div></div>
+
+<!-- MODAL: Membership -->
+<div class="modal-overlay" id="modal-membership" onclick="handleOverlayClick(event,'modal-membership')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Join the Chama — 2026</h2><div class="modal-subtitle">Begin your journey with our Kiambu sisterhood</div></div><button class="modal-close" onclick="closeModal('modal-membership')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>Who Can Join?</h3><p>Mothers of Destiny welcomes mothers of children with any form of disability, primarily based in Kiambu County. New members are accepted by group consensus and should be introduced by an existing member or through an outreach meeting.</p></div><div class="modal-section"><h3>Membership Application</h3><div class="modal-form"><div class="form-row"><div class="form-group"><label class="form-label">First Name</label><input type="text" class="form-input" placeholder="First name"></div><div class="form-group"><label class="form-label">Last Name</label><input type="text" class="form-input" placeholder="Last name"></div></div><div class="form-group"><label class="form-label">Phone / WhatsApp</label><input type="text" class="form-input" placeholder="+254..."></div><div class="form-group"><label class="form-label">Location in Kiambu</label><input type="text" class="form-input" placeholder="e.g. Kiambu Town, Thika, Ruiru..."></div><div class="form-group"><label class="form-label">Child's Condition (optional)</label><input type="text" class="form-input" placeholder="e.g. Cerebral Palsy, Down Syndrome..."></div><div class="form-group"><label class="form-label">How did you hear about us?</label><select class="form-select"><option>Friend / Member</option><option>Kiambu Hospital</option><option>Church</option><option>Social Media</option><option>This Website</option></select></div><button class="btn-primary" style="width:100%;justify-content:center" onclick="handleForm(this,'Your application has been received! We will contact you via WhatsApp.')">Submit Application</button></div></div></div></div></div>
+
+<!-- MODAL: Contact Form -->
+<div class="modal-overlay" id="modal-contact" onclick="handleOverlayClick(event,'modal-contact')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Contact Us</h2><div class="modal-subtitle">Reach the Mothers of Destiny Kiambu team</div></div><button class="modal-close" onclick="closeModal('modal-contact')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><div style="display:flex;flex-direction:column;gap:14px;margin-bottom:28px"><div class="ci-item"><div class="ci-icon-wrap m" style="background:rgba(128,0,0,.1)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#800000" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5 19.79 19.79 0 0 1 1.61 5a2 2 0 0 1 1.99-2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.4a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17.92z"/></svg></div><div><div class="ci-label">WhatsApp — Kiambu</div><div class="ci-value">+254 712 883 849</div></div></div><div class="ci-item"><div class="ci-icon-wrap p" style="background:rgba(108,92,231,.1)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="ci-label">Location</div><div class="ci-value">Kiambu County, Kenya</div></div></div></div><div class="form-group"><label class="form-label">Name</label><input type="text" class="form-input" placeholder="Your full name"></div><div class="form-group"><label class="form-label">Contact</label><input type="text" class="form-input" placeholder="Phone or email"></div><div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" placeholder="Your message..."></textarea></div><button class="btn-primary" style="width:100%;justify-content:center" onclick="handleForm(this,'Message sent! We will be in touch soon.')">Send Message</button></div><div style="text-align:center;margin-top:16px"><a href="https://wa.me/254712883849" target="_blank" class="btn-whatsapp" style="font-size:.88rem">Or WhatsApp Directly</a></div></div></div></div></div>
+
+<!-- MODAL: FAQ -->
+<div class="modal-overlay" id="modal-faq" onclick="handleOverlayClick(event,'modal-faq')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Frequently Asked Questions</h2><div class="modal-subtitle">Kiambu chama — 2026 edition</div></div><button class="modal-close" onclick="closeModal('modal-faq')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body">
+  <div class="faq-item"><div class="faq-q">Can anyone join Mothers of Destiny?</div><p class="faq-a">We welcome mothers of children with disabilities, primarily in Kiambu County. New members are accepted by group consensus.</p></div>
+  <div class="faq-item"><div class="faq-q">What is the monthly contribution?</div><p class="faq-a">Each member contributes KES 1,500 per month — confirmed at the 2026 AGM in Kiambu.</p></div>
+  <div class="faq-item"><div class="faq-q">How is the money shared?</div><p class="faq-a">Contributions are pooled and shared among members in rotation (merry-go-round), with a portion saved in our Kiambu bank account.</p></div>
+  <div class="faq-item"><div class="faq-q">Where are meetings held in 2026?</div><p class="faq-a">Meetings rotate among members' homes across Kiambu County, every 3rd Saturday of the month. Venue announced via WhatsApp group.</p></div>
+  <div class="faq-item"><div class="faq-q">What ceremonies happened in 2026 so far?</div><p class="faq-a">In 2026 we have held our New Year Vision Setting (January), Valentine's Solidarity Drive (February), 13th Anniversary Gala (March), Easter Fellowship (April), and the AGM (May).</p></div>
+  <div class="faq-item"><div class="faq-q">Can I donate if I'm not a member?</div><p class="faq-a">Yes! We welcome donations from friends and well-wishers. Contact us via WhatsApp: +254 712 883 849.</p></div>
+</div></div></div>
+
+<!-- MODAL: Blog -->
+<div class="modal-overlay" id="modal-blog" onclick="handleOverlayClick(event,'modal-blog')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">2026 News &amp; Updates</h2><div class="modal-subtitle">What's happening in our Kiambu chama</div></div><button class="modal-close" onclick="closeModal('modal-blog')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body">
+  <div class="blog-post"><div class="bp-date">MAY 2026</div><div class="bp-title">2026 AGM — Goals Set, Future Bright</div><p class="bp-excerpt">Our Annual General Meeting at Kiambu Town Hall was a landmark. All 13 members attended. The 2026 savings target was set, new programs announced, and a resolution passed to plan our first Children's Activity Day before year-end.</p></div>
+  <div class="blog-post"><div class="bp-date">MARCH 2026</div><div class="bp-title">13th Anniversary Gala — A Night to Remember</div><p class="bp-excerpt">What a night! Thirteen years of Mothers of Destiny in Kiambu celebrated with a formal dinner, certificates for long-serving members, and speeches that moved every heart in the room. Grace received a special leadership award.</p></div>
+  <div class="blog-post"><div class="bp-date">FEBRUARY 2026</div><div class="bp-title">Valentine's Solidarity Drive Raises KES 8,000</div><p class="bp-excerpt">Love was truly in the air. Members organized a love-themed fundraiser to support two children requiring therapy equipment. KES 8,000 raised and delivered within the same week.</p></div>
+  <div class="blog-post"><div class="bp-date">JANUARY 2026</div><div class="bp-title">New Year Vision Setting in Kiambu</div><p class="bp-excerpt">We opened 2026 with intention at Mary's home in Kiambu. Members shared personal and group goals, renewed commitment vows, and prayed together over the year ahead. The energy was extraordinary.</p></div>
+  <div class="blog-post"><div class="bp-date">DECEMBER 2025</div><div class="bp-title">Year-End Gala — Awards &amp; Celebration</div><p class="bp-excerpt">Our first ever formal awards evening in Kiambu Town. Members received awards for Most Consistent Contributor, Most Encouraging Sister, and Best Meeting Host of 2025. A night of tears, laughter, and gratitude.</p></div>
+</div></div></div>
+
+<!-- MODAL: Privacy Policy -->
+<div class="modal-overlay" id="modal-privacy" onclick="handleOverlayClick(event,'modal-privacy')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Privacy Policy</h2><div class="modal-subtitle">How we protect your information — Updated 2026</div></div><button class="modal-close" onclick="closeModal('modal-privacy')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>Information We Collect</h3><p>When you contact us or apply for membership, we collect basic personal information (name, phone number, location within Kiambu). This is used solely to process your inquiry or application.</p></div><div class="modal-section"><h3>Confidentiality</h3><p>All member information, personal stories, financial details, and family matters shared within our Kiambu chama circle are held in the strictest confidence. Nothing is shared outside the group without explicit consent.</p></div><div class="modal-section"><h3>Contact</h3><p>For privacy concerns: WhatsApp +254 712 883 849 · Kiambu County, Kenya · 2026</p></div></div></div></div>
+
+<!-- MODAL: Terms -->
+<div class="modal-overlay" id="modal-terms" onclick="handleOverlayClick(event,'modal-terms')"><div class="modal-box"><div class="modal-header"><div><h2 class="modal-title">Terms &amp; Conditions</h2><div class="modal-subtitle">Chama rules — Updated 2026 AGM, Kiambu</div></div><button class="modal-close" onclick="closeModal('modal-terms')"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="modal-body"><div class="modal-section"><h3>Membership Terms — 2026</h3><ul><li>All members must be mothers of children with disabilities</li><li>Monthly contribution of KES 1,500 confirmed for 2026 by AGM</li><li>Members must attend Kiambu meetings regularly or notify leadership in advance</li><li>All financial decisions are made by group consensus</li></ul></div><div class="modal-section"><h3>Conduct</h3><ul><li>Members shall treat each other with dignity and respect at all times in Kiambu</li><li>Confidentiality of shared personal information must be maintained</li><li>Disputes resolved through Chair Lady mediation</li></ul></div><div class="modal-section"><h3>Financial Terms</h3><ul><li>No member may access group savings without two signatories</li><li>Financial records available to any member upon request</li><li>2026 savings targets as agreed at the May 2026 AGM</li></ul></div></div></div></div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+// ===== MEMBERS DATA =====
+const membersData=[{name:'Grace Wanjiku',initials:'GW'},{name:'Mary Achieng',initials:'MA'},{name:'Esther Njeri',initials:'EN'},{name:'Faith Wambui',initials:'FW'},{name:'Agnes Muthoni',initials:'AM'},{name:'Sarah Adhiambo',initials:'SA'},{name:'Mercy Wairimu',initials:'MW'},{name:'Rose Chemutai',initials:'RC'},{name:'Joyce Njambi',initials:'JN'},{name:'Beatrice Auma',initials:'BA'},{name:'Winnie Chepkoech',initials:'WC'},{name:'Lilian Mwende',initials:'LM'},{name:'Diana Wanjiru',initials:'DW'}];
+const avatarGradients=['linear-gradient(135deg,#800000,#D4AF37)','linear-gradient(135deg,#6C5CE7,#800000)','linear-gradient(135deg,#D4AF37,#6C5CE7)','linear-gradient(135deg,#800000,#6C5CE7)','linear-gradient(135deg,#2ECC71,#800000)','linear-gradient(135deg,#D4AF37,#800000)'];
+const membersGrid=document.querySelector('.members-grid');
+if(membersGrid)membersData.forEach((m,i)=>{membersGrid.innerHTML+=`<div class="member-chip"><div class="mc-avatar" style="background:${avatarGradients[i%avatarGradients.length]}">${m.initials}</div><div class="mc-name">${m.name}</div><div class="mc-status">Active · Kiambu</div></div>`});
+
+// ===== YEARS ACTIVE (2026) =====
+const yearsActive=2026-2013;
+document.querySelectorAll('#yearsActive,#yearsCounter').forEach(el=>el.setAttribute('data-target',yearsActive));
+
+// ===== NEXT MEETING (3rd Saturday) =====
+function getThirdSaturday(year,month){const d=new Date(year,month,1);let count=0;while(true){if(d.getDay()===6){count++;if(count===3)return new Date(d)}d.setDate(d.getDate()+1)}}
+function calcNextMeeting(){const now=new Date();let d=getThirdSaturday(now.getFullYear(),now.getMonth());if(d<=now)d=getThirdSaturday(now.getFullYear(),now.getMonth()+1);return d}
+const nextMeeting=calcNextMeeting();
+const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const dayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const nmd=document.getElementById('nextMeetingDate');
+if(nmd)nmd.textContent=`${dayNames[nextMeeting.getDay()]}, ${nextMeeting.getDate()} ${months[nextMeeting.getMonth()]} ${nextMeeting.getFullYear()}`;
+
+// ===== COUNTDOWN =====
+function updateCountdown(){const now=new Date();const diff=nextMeeting-now;if(diff<=0){['cdDays','cdHours','cdMins','cdSecs'].forEach(id=>{const e=document.getElementById(id);if(e)e.textContent='0'});return}const d=Math.floor(diff/86400000);const h=Math.floor((diff%86400000)/3600000);const m=Math.floor((diff%3600000)/60000);const s=Math.floor((diff%60000)/1000);const set=(id,val)=>{const e=document.getElementById(id);if(e)e.textContent=String(val).padStart(2,'0')};set('cdDays',d);set('cdHours',h);set('cdMins',m);set('cdSecs',s)}
+updateCountdown();setInterval(updateCountdown,1000);
+
+// ===== MODALS =====
+function openModal(id){const o=document.getElementById(id);if(!o)return;document.body.style.overflow='hidden';o.style.display='flex';requestAnimationFrame(()=>o.classList.add('active'))}
+function closeModal(id){const o=document.getElementById(id);if(!o)return;o.classList.remove('active');setTimeout(()=>{o.style.display='none';document.body.style.overflow=''},300)}
+function handleOverlayClick(e,id){if(e.target===e.currentTarget)closeModal(id)}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.modal-overlay.active').forEach(m=>closeModal(m.id))});
+
+// ===== DARK MODE =====
+function toggleDark(){document.body.classList.toggle('dark-mode');const icon=document.getElementById('darkIcon');if(document.body.classList.contains('dark-mode')){icon.innerHTML='<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>'}else{icon.innerHTML='<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>'}}
+
+// ===== NAVBAR SCROLL =====
+window.addEventListener('scroll',()=>document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>20));
+
+// ===== MOBILE MENU =====
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+function closeMenu(){document.getElementById('mobileMenu').classList.remove('open')}
+
+// ===== TESTIMONIALS =====
+let testiIndex=0;const testiCards=document.querySelectorAll('.testi-card');const testiNav=document.getElementById('testiNav');
+testiCards.forEach((_,i)=>{const dot=document.createElement('button');dot.className='testi-dot'+(i===0?' active':'');dot.setAttribute('aria-label',`Testimonial ${i+1}`);dot.onclick=()=>goToTesti(i);testiNav.appendChild(dot)});
+function goToTesti(i){testiIndex=i;document.getElementById('testiTrack').style.transform=`translateX(-${i*100}%)`;document.querySelectorAll('.testi-dot').forEach((d,j)=>d.classList.toggle('active',j===i))}
+function moveTesti(dir){testiIndex=(testiIndex+dir+testiCards.length)%testiCards.length;goToTesti(testiIndex)}
+setInterval(()=>moveTesti(1),6000);
+
+// ===== COUNTERS =====
+function animateCounters(){document.querySelectorAll('.counter-num').forEach(el=>{const target=parseInt(el.getAttribute('data-target'));const duration=1800;const start=performance.now();function update(now){const elapsed=now-start;const progress=Math.min(elapsed/duration,1);const eased=1-Math.pow(1-progress,3);el.textContent=Math.floor(eased*target).toLocaleString();if(progress<1)requestAnimationFrame(update)}requestAnimationFrame(update)})}
+
+// ===== SCROLL REVEAL =====
+const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');if(entry.target.closest('#counters'))animateCounters()}})},{threshold:.12});
+document.querySelectorAll('.reveal,.reveal-up').forEach(el=>observer.observe(el));
+
+// ===== FORM HANDLERS =====
+function handleForm(btn,msg){const orig=btn.textContent;btn.textContent='Sending...';btn.disabled=true;setTimeout(()=>{btn.textContent='Sent!';btn.style.background='linear-gradient(135deg,#2ECC71,#128C7E)';setTimeout(()=>{btn.textContent=orig;btn.disabled=false;btn.style.background=''},3000);alert(msg)},1200)}
+function handleContactForm(btn){handleForm(btn,'Thank you! We will be in touch via WhatsApp soon. — Mothers of Destiny, Kiambu')}
+function handleNewsletter(btn){handleForm(btn,'You have subscribed to Mothers of Destiny 2026 updates from Kiambu!')}
+</script>
+</body>
+</html>
